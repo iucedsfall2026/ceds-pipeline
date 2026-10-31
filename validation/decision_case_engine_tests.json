@@ -1,0 +1,97 @@
+[
+  {
+    "nation": "Cherokee",
+    "test": "Source-derived finding",
+    "cell": "B9",
+    "actual": 227,
+    "expected": 227,
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Base economic threshold",
+    "cell": "B17",
+    "actual": 0.0299589249402013,
+    "expected": 0.0299589249402013,
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Zero capital premium",
+    "cell": "B17",
+    "actual": 0,
+    "expected": 0,
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Blank premium blocks output",
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Lower distributed capital",
+    "cell": "B17",
+    "actual": -0.01497946247010065,
+    "expected": -0.01497946247010065,
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Zero discount threshold",
+    "cell": "B17",
+    "actual": 0.021333333333333333,
+    "expected": 0.021333333333333333,
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Source-derived finding",
+    "cell": "B9",
+    "actual": 364,
+    "expected": 364,
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Base economic threshold",
+    "cell": "B17",
+    "actual": 137722.18519171016,
+    "expected": 137722.18519171016,
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Unrelated missing selected alternative does not block comparison",
+    "cell": "B17",
+    "actual": 137722.18519171016,
+    "expected": 137722.18519171016,
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Blank horizon blocks comparison",
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Zero rehab capital is valid",
+    "cell": "B18",
+    "actual": -137722.18519171016,
+    "expected": -137722.18519171016,
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Blank comparator blocks output",
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Zero discount threshold",
+    "cell": "B17",
+    "actual": 260000,
+    "expected": 260000,
+    "status": "PASS"
+  }
+]

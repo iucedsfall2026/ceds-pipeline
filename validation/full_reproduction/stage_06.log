@@ -1,0 +1,10 @@
+Stage 6A Part 1 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/shared
+{
+  "outputs": {
+    "regional_year_rows": 16,
+    "qcew_sector_year_rows": 307,
+    "cbp_sector_year_rows": 221
+  },
+  "suppressed_qcew": 731,
+  "complete_qcew_sector_year": 63
+}

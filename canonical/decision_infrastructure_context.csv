@@ -1,0 +1,5 @@
+nation,indicator,value,unit,period,geography,source,class_,meaning
+Cherokee,Mapped road length,41452.142,km,2025,Cherokee OTSA,processed/stage4/TRIBAL_ROAD_CONTEXT_2025.csv,B staged geospatial derivation,"Mapped network context only; does not measure road condition, travel time, access, ownership or project readiness"
+Cherokee,Households with broadband subscription,0.860536900664372,share,2020-2024,ACS statistical area,ACS B28002_004E/001E,B derived from A,"Subscription is not speed, availability, affordability or reliability"
+White Earth,Mapped road length,3947.996,km,2025,White Earth reservation plus off-reservation trust land,processed/stage4/TRIBAL_ROAD_CONTEXT_2025.csv,B staged geospatial derivation,"Mapped network context only; does not measure road condition, travel time, access, ownership or project readiness"
+White Earth,Households with broadband subscription,0.8509246088193456,share,2020-2024,ACS statistical area,ACS B28002_004E/001E,B derived from A,"Subscription is not speed, availability, affordability or reliability"

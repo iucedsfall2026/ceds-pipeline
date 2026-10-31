@@ -1,0 +1,11 @@
+Stage 6C White Earth Part 1 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/white_earth
+{
+  "outputs": {
+    "WHITE_EARTH_COMMUNITY_NEEDS_SCREEN.csv": 6,
+    "WHITE_EARTH_SECTOR_CONTEXT.csv": 10,
+    "WHITE_EARTH_DEVELOPMENT_SEQUENCE_HYPOTHESES.csv": 3,
+    "WHITE_EARTH_FUNDING_CANDIDATE_CONTEXT.csv": 30,
+    "WHITE_EARTH_DECISION_QUESTIONS.csv": 6
+  },
+  "checks": "PASS_SOURCE_HASHES_9_FINDINGS_10_SECTOR_PAIRS_NO_RANKINGS_NO_CAUSAL_CLAIMS"
+}

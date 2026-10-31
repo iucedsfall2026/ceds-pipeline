@@ -1,0 +1,12 @@
+Stage 6B Cherokee Part 1 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee
+{
+  "outputs": {
+    "CHEROKEE_INDUSTRY_CANDIDATE_SCREEN.csv": 5,
+    "CHEROKEE_INFRASTRUCTURE_CONTEXT_SCREEN.csv": 7,
+    "CHEROKEE_ENERGY_BESS_DATA_REQUIREMENTS.csv": 10,
+    "CHEROKEE_ENERGY_ALTERNATIVES_SCREEN.csv": 4,
+    "CHEROKEE_FUNDING_CANDIDATE_CONTEXT.csv": 48,
+    "CHEROKEE_DECISION_QUESTIONS.csv": 6
+  },
+  "checks": "PASS_PART5_SOURCE_HASHES_COUNTS_ENDPOINT_MATH_AND_FUNDING_PROVISIONAL_STATUS"
+}

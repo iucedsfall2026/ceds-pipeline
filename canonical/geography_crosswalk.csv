@@ -1,0 +1,20 @@
+nation,geography_id,name,type,relationship,verification
+Cherokee,40001,Adair,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40021,Cherokee,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40035,Craig,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40041,Delaware,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40091,McIntosh,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40097,Mayes,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40101,Muskogee,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40105,Nowata,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40115,Ottawa,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40131,Rogers,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40135,Sequoyah,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40143,Tulsa,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40145,Wagoner,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,40147,Washington,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+White Earth,27005,Becker,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+White Earth,27029,Clearwater,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+White Earth,27087,Mahnomen,Reference county,Regional context; not tribal ownership/citizenship,Packaged FIPS/name crosswalk; no legal boundary equivalence
+Cherokee,5550,"Cherokee OTSA, OK",ACS census geography,All census residents; not enrolled citizens,Matched packaged ACS keys and official API geography class
+White Earth,4595,"White Earth Reservation and Off-Reservation Trust Land, MN",ACS census geography,All census residents; not enrolled citizens,Matched packaged ACS keys and official API geography class

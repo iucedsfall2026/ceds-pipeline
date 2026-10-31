@@ -1,0 +1,1479 @@
+[
+  {
+    "file": "Cherokee_Economic_Intelligence.xlsx",
+    "sheets": [
+      {
+        "name": "Overview",
+        "sheetId": "1",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R010e88c81389493a"
+      },
+      {
+        "name": "Industry Evidence",
+        "sheetId": "2",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R0399c05ee0d9415c"
+      },
+      {
+        "name": "BESS Model",
+        "sheetId": "3",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R41431fb9ab2f46d4"
+      },
+      {
+        "name": "Sensitivity",
+        "sheetId": "4",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "Rdf60a0de64ad4408"
+      },
+      {
+        "name": "CEDS Actions",
+        "sheetId": "5",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "Rc060275ceadb4a97"
+      },
+      {
+        "name": "Sources & QA",
+        "sheetId": "6",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R989513e5cb044e53"
+      }
+    ],
+    "charts": 0,
+    "formulas": [
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "A8",
+        "formula": "COUNTA('Industry Evidence'!A6:A10)",
+        "cached": "5"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "B8",
+        "formula": "'Industry Evidence'!I6",
+        "cached": "0.03815436"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "C8",
+        "formula": "COUNT('Industry Evidence'!L6:L10)",
+        "cached": "2"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "D8",
+        "formula": "'BESS Model'!B13",
+        "cached": "0.1497946247010065"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "E8",
+        "formula": "COUNTA('CEDS Actions'!A6:A11)",
+        "cached": "6"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "E6",
+        "formula": "IF(C6=0,\"\",D6/C6-1)",
+        "cached": "0.09007936507936498"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "H6",
+        "formula": "(G6-F6)*100",
+        "cached": "0.4395839999999998"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "L6",
+        "formula": "IF(OR(J6=\"\",K6=\"\",J6=0),\"\",K6/J6-1)",
+        "cached": "0.024740901001500504"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "E7",
+        "formula": "IF(C7=0,\"\",D7/C7-1)",
+        "cached": "-0.06768060836501899"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "H7",
+        "formula": "(G7-F7)*100",
+        "cached": "-0.46754099999999976"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "L7",
+        "formula": "IF(OR(J7=\"\",K7=\"\",J7=0),\"\",K7/J7-1)",
+        "cached": "-0.018598615916954997"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "E8",
+        "formula": "IF(C8=0,\"\",D8/C8-1)",
+        "cached": "0.09579100145137875"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "H8",
+        "formula": "(G8-F8)*100",
+        "cached": "0.1334090000000003"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "L8",
+        "formula": "IF(OR(J8=\"\",K8=\"\",J8=0),\"\",K8/J8-1)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "E9",
+        "formula": "IF(C9=0,\"\",D9/C9-1)",
+        "cached": "0.09336162473476817"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "H9",
+        "formula": "(G9-F9)*100",
+        "cached": "0.611847"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "L9",
+        "formula": "IF(OR(J9=\"\",K9=\"\",J9=0),\"\",K9/J9-1)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "E10",
+        "formula": "IF(C10=0,\"\",D10/C10-1)",
+        "cached": "0.05320512820512824"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "H10",
+        "formula": "(G10-F10)*100",
+        "cached": "0.15775300000000214"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet2.xml",
+        "cell": "L10",
+        "formula": "IF(OR(J10=\"\",K10=\"\",J10=0),\"\",K10/J10-1)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "B12",
+        "formula": "IF(OR(B8<=0,B9<0),\"\",(1-(1+B9)^(-B8))/B9)",
+        "cached": "9.10791400510915"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "B13",
+        "formula": "IF(B12=\"\",\"\",1/B12+B6)",
+        "cached": "0.1497946247010065"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "B14",
+        "formula": "IF(B10=\"\",\"\",B10*B13)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "B15",
+        "formula": "IF(OR(B10=\"\",B11=\"\"),\"\",-B10+(B11-B10*B6)*B12)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C6",
+        "formula": "(1-(1+B6)^(-A6))/B6",
+        "cached": "4.579707187194537"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D6",
+        "formula": "1/C6+'BESS Model'!$B$6",
+        "cached": "0.2583545714005758"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "H6",
+        "formula": "1/((1-(1+$G6)^(-5))/$G6)+'BESS Model'!$B$6",
+        "cached": "0.2583545714005758"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "I6",
+        "formula": "1/((1-(1+$G6)^(-10))/$G6)+'BESS Model'!$B$6",
+        "cached": "0.15723050660515953"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "J6",
+        "formula": "1/((1-(1+$G6)^(-15))/$G6)+'BESS Model'!$B$6",
+        "cached": "0.123766580462288"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C7",
+        "formula": "(1-(1+B7)^(-A7))/B7",
+        "cached": "4.3294766706308225"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D7",
+        "formula": "1/C7+'BESS Model'!$B$6",
+        "cached": "0.27097479812826797"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "H7",
+        "formula": "1/((1-(1+$G7)^(-5))/$G7)+'BESS Model'!$B$6",
+        "cached": "0.27097479812826797"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "I7",
+        "formula": "1/((1-(1+$G7)^(-10))/$G7)+'BESS Model'!$B$6",
+        "cached": "0.16950457496545662"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "J7",
+        "formula": "1/((1-(1+$G7)^(-15))/$G7)+'BESS Model'!$B$6",
+        "cached": "0.13634228760924433"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C8",
+        "formula": "(1-(1+B8)^(-A8))/B8",
+        "cached": "4.100197435947596"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D8",
+        "formula": "1/C8+'BESS Model'!$B$6",
+        "cached": "0.28389069444137394"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "H8",
+        "formula": "1/((1-(1+$G8)^(-5))/$G8)+'BESS Model'!$B$6",
+        "cached": "0.28389069444137394"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "I8",
+        "formula": "1/((1-(1+$G8)^(-10))/$G8)+'BESS Model'!$B$6",
+        "cached": "0.18237750272736467"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "J8",
+        "formula": "1/((1-(1+$G8)^(-15))/$G8)+'BESS Model'!$B$6",
+        "cached": "0.1497946247010065"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C9",
+        "formula": "(1-(1+B9)^(-A9))/B9",
+        "cached": "3.8896512633517197"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D9",
+        "formula": "1/C9+'BESS Model'!$B$6",
+        "cached": "0.29709245695674474"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "H9",
+        "formula": "1/((1-(1+$G9)^(-5))/$G9)+'BESS Model'!$B$6",
+        "cached": "0.29709245695674474"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "I9",
+        "formula": "1/((1-(1+$G9)^(-10))/$G9)+'BESS Model'!$B$6",
+        "cached": "0.1958200899090337"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "J9",
+        "formula": "1/((1-(1+$G9)^(-15))/$G9)+'BESS Model'!$B$6",
+        "cached": "0.16405888265031005"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C10",
+        "formula": "(1-(1+B10)^(-A10))/B10",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D10",
+        "formula": "1/C10+'BESS Model'!$B$6",
+        "cached": "0.15723050660515953"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C11",
+        "formula": "(1-(1+B11)^(-A11))/B11",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D11",
+        "formula": "1/C11+'BESS Model'!$B$6",
+        "cached": "0.16950457496545662"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C12",
+        "formula": "(1-(1+B12)^(-A12))/B12",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D12",
+        "formula": "1/C12+'BESS Model'!$B$6",
+        "cached": "0.18237750272736467"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C13",
+        "formula": "(1-(1+B13)^(-A13))/B13",
+        "cached": "6.417657701159013"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D13",
+        "formula": "1/C13+'BESS Model'!$B$6",
+        "cached": "0.1958200899090337"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C14",
+        "formula": "(1-(1+B14)^(-A14))/B14",
+        "cached": "11.937935086776086"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D14",
+        "formula": "1/C14+'BESS Model'!$B$6",
+        "cached": "0.123766580462288"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C15",
+        "formula": "(1-(1+B15)^(-A15))/B15",
+        "cached": "10.3796580381806"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D15",
+        "formula": "1/C15+'BESS Model'!$B$6",
+        "cached": "0.13634228760924433"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C16",
+        "formula": "(1-(1+B16)^(-A16))/B16",
+        "cached": "9.10791400510915"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D16",
+        "formula": "1/C16+'BESS Model'!$B$6",
+        "cached": "0.1497946247010065"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C17",
+        "formula": "(1-(1+B17)^(-A17))/B17",
+        "cached": "8.060688429854247"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D17",
+        "formula": "1/C17+'BESS Model'!$B$6",
+        "cached": "0.16405888265031005"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C18",
+        "formula": "(1-(1+B18)^(-A18))/B18",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D18",
+        "formula": "1/C18+'BESS Model'!$B$6",
+        "cached": "0.10721570759685908"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C19",
+        "formula": "(1-(1+B19)^(-A19))/B19",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D19",
+        "formula": "1/C19+'BESS Model'!$B$6",
+        "cached": "0.12024258719069128"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C20",
+        "formula": "(1-(1+B20)^(-A20))/B20",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D20",
+        "formula": "1/C20+'BESS Model'!$B$6",
+        "cached": "0.13439292574325565"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "C21",
+        "formula": "(1-(1+B21)^(-A21))/B21",
+        "cached": "9.128545669085923"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet4.xml",
+        "cell": "D21",
+        "formula": "1/C21+'BESS Model'!$B$6",
+        "cached": "0.1495464750082292"
+      }
+    ]
+  },
+  {
+    "file": "White_Earth_Development_Intelligence.xlsx",
+    "sheets": [
+      {
+        "name": "Overview",
+        "sheetId": "1",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R359433b1391c4084"
+      },
+      {
+        "name": "Socioeconomic Evidence",
+        "sheetId": "2",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "Rbc8a8478457b4d73"
+      },
+      {
+        "name": "Industry Context",
+        "sheetId": "3",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "Re9136b3137ec4c63"
+      },
+      {
+        "name": "HUD Limits",
+        "sheetId": "4",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R344730d643d34c55"
+      },
+      {
+        "name": "Housing Model",
+        "sheetId": "5",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R25eb93e826864287"
+      },
+      {
+        "name": "HUD Sensitivity",
+        "sheetId": "6",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R0f41b07316614c94"
+      },
+      {
+        "name": "Alternatives",
+        "sheetId": "7",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "Rd80e5523d46d4b75"
+      },
+      {
+        "name": "CEDS Actions",
+        "sheetId": "8",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R206109c9ac4d47f0"
+      },
+      {
+        "name": "Sources & QA",
+        "sheetId": "9",
+        "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id": "R997e9b302b5c4082"
+      }
+    ],
+    "charts": 0,
+    "formulas": [
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "A8",
+        "formula": "'Socioeconomic Evidence'!B7",
+        "cached": "0.32325760000000003"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "B8",
+        "formula": "'Socioeconomic Evidence'!B6",
+        "cached": "0.2158652"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "C8",
+        "formula": "COUNTA('Industry Context'!B6:B14)",
+        "cached": "9"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "D8",
+        "formula": "VLOOKUP(3,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet1.xml",
+        "cell": "E8",
+        "formula": "COUNTA('CEDS Actions'!A6:A8)",
+        "cached": "3"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E6",
+        "formula": "IF(C6=0,\"\",D6/C6-1)",
+        "cached": "0.07870370370370372"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E7",
+        "formula": "IF(C7=0,\"\",D7/C7-1)",
+        "cached": "0.06818181818181812"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E8",
+        "formula": "IF(C8=0,\"\",D8/C8-1)",
+        "cached": "0.0393258426966292"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E9",
+        "formula": "IF(C9=0,\"\",D9/C9-1)",
+        "cached": "0.01388888888888884"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E10",
+        "formula": "IF(C10=0,\"\",D10/C10-1)",
+        "cached": "-0.05063291139240511"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E11",
+        "formula": "IF(C11=0,\"\",D11/C11-1)",
+        "cached": "-0.01388888888888884"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E12",
+        "formula": "IF(C12=0,\"\",D12/C12-1)",
+        "cached": "0.008547008547008517"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E13",
+        "formula": "IF(C13=0,\"\",D13/C13-1)",
+        "cached": "-0.05833333333333335"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet3.xml",
+        "cell": "E14",
+        "formula": "IF(C14=0,\"\",D14/C14-1)",
+        "cached": "-0.09395973154362414"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet5.xml",
+        "cell": "B9",
+        "formula": "VLOOKUP(B6,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet5.xml",
+        "cell": "B10",
+        "formula": "(1-(1+B8)^(-B7))/B8",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet5.xml",
+        "cell": "B11",
+        "formula": "B9/B10",
+        "cached": "44081.90721390378"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet5.xml",
+        "cell": "B15",
+        "formula": "IF(OR(B12=\"\",B13=\"\"),\"\",B12+B13*B10)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet5.xml",
+        "cell": "B16",
+        "formula": "IF(OR(B15=\"\",B14=\"\",B14=0),\"\",B15/(B14*B10))",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D6",
+        "formula": "VLOOKUP(A6,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E6",
+        "formula": "(1-(1+C6)^(-B6))/C6",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F6",
+        "formula": "D6/E6",
+        "cached": "51433.82969845429"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "J6",
+        "formula": "F25",
+        "cached": "71144.37429387332"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D7",
+        "formula": "VLOOKUP(A7,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E7",
+        "formula": "(1-(1+C7)^(-B7))/C7",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F7",
+        "formula": "D7/E7",
+        "cached": "56818.966724919395"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "J7",
+        "formula": "F28",
+        "cached": "44081.90721390378"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D8",
+        "formula": "VLOOKUP(A8,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E8",
+        "formula": "(1-(1+C8)^(-B8))/C8",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F8",
+        "formula": "D8/E8",
+        "cached": "62466.84792410669"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "J8",
+        "formula": "F31",
+        "cached": "35736.526272830575"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D9",
+        "formula": "VLOOKUP(A9,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E9",
+        "formula": "(1-(1+C9)^(-B9))/C9",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F9",
+        "formula": "D9/E9",
+        "cached": "29490.286766753554"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D10",
+        "formula": "VLOOKUP(A10,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E10",
+        "formula": "(1-(1+C10)^(-B10))/C10",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F10",
+        "formula": "D10/E10",
+        "cached": "35205.71294663109"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D11",
+        "formula": "VLOOKUP(A11,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E11",
+        "formula": "(1-(1+C11)^(-B11))/C11",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F11",
+        "formula": "D11/E11",
+        "cached": "41414.04663352173"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D12",
+        "formula": "VLOOKUP(A12,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E12",
+        "formula": "(1-(1+C12)^(-B12))/C12",
+        "cached": "19.60044134946979"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F12",
+        "formula": "D12/E12",
+        "cached": "22384.240853426923"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D13",
+        "formula": "VLOOKUP(A13,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E13",
+        "formula": "(1-(1+C13)^(-B13))/C13",
+        "cached": "15.372451026882842"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F13",
+        "formula": "D13/E13",
+        "cached": "28540.731678555618"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D14",
+        "formula": "VLOOKUP(A14,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "438741"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E14",
+        "formula": "(1-(1+C14)^(-B14))/C14",
+        "cached": "12.409041183505861"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F14",
+        "formula": "D14/E14",
+        "cached": "35356.55926286843"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D15",
+        "formula": "VLOOKUP(A15,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E15",
+        "formula": "(1-(1+C15)^(-B15))/C15",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F15",
+        "formula": "D15/E15",
+        "cached": "57096.532089509914"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D16",
+        "formula": "VLOOKUP(A16,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E16",
+        "formula": "(1-(1+C16)^(-B16))/C16",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F16",
+        "formula": "D16/E16",
+        "cached": "63074.55571405082"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D17",
+        "formula": "VLOOKUP(A17,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E17",
+        "formula": "(1-(1+C17)^(-B17))/C17",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F17",
+        "formula": "D17/E17",
+        "cached": "69344.25081584931"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D18",
+        "formula": "VLOOKUP(A18,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E18",
+        "formula": "(1-(1+C18)^(-B18))/C18",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F18",
+        "formula": "D18/E18",
+        "cached": "32737.074306512237"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D19",
+        "formula": "VLOOKUP(A19,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E19",
+        "formula": "(1-(1+C19)^(-B19))/C19",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F19",
+        "formula": "D19/E19",
+        "cached": "39081.75087829024"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D20",
+        "formula": "VLOOKUP(A20,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E20",
+        "formula": "(1-(1+C20)^(-B20))/C20",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F20",
+        "formula": "D20/E20",
+        "cached": "45973.60251862395"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D21",
+        "formula": "VLOOKUP(A21,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E21",
+        "formula": "(1-(1+C21)^(-B21))/C21",
+        "cached": "19.60044134946979"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F21",
+        "formula": "D21/E21",
+        "cached": "24848.6751556324"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D22",
+        "formula": "VLOOKUP(A22,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E22",
+        "formula": "(1-(1+C22)^(-B22))/C22",
+        "cached": "15.372451026882842"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F22",
+        "formula": "D22/E22",
+        "cached": "31682.9761986733"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D23",
+        "formula": "VLOOKUP(A23,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "487045"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E23",
+        "formula": "(1-(1+C23)^(-B23))/C23",
+        "cached": "12.409041183505861"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F23",
+        "formula": "D23/E23",
+        "cached": "39249.20489806915"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D24",
+        "formula": "VLOOKUP(A24,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E24",
+        "formula": "(1-(1+C24)^(-B24))/C24",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F24",
+        "formula": "D24/E24",
+        "cached": "64401.51664759722"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D25",
+        "formula": "VLOOKUP(A25,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E25",
+        "formula": "(1-(1+C25)^(-B25))/C25",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F25",
+        "formula": "D25/E25",
+        "cached": "71144.37429387332"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D26",
+        "formula": "VLOOKUP(A26,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E26",
+        "formula": "(1-(1+C26)^(-B26))/C26",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F26",
+        "formula": "D26/E26",
+        "cached": "78216.22014329958"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D27",
+        "formula": "VLOOKUP(A27,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E27",
+        "formula": "(1-(1+C27)^(-B27))/C27",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F27",
+        "formula": "D27/E27",
+        "cached": "36925.48669399532"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D28",
+        "formula": "VLOOKUP(A28,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E28",
+        "formula": "(1-(1+C28)^(-B28))/C28",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F28",
+        "formula": "D28/E28",
+        "cached": "44081.90721390378"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D29",
+        "formula": "VLOOKUP(A29,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E29",
+        "formula": "(1-(1+C29)^(-B29))/C29",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F29",
+        "formula": "D29/E29",
+        "cached": "51855.50890046344"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D30",
+        "formula": "VLOOKUP(A30,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E30",
+        "formula": "(1-(1+C30)^(-B30))/C30",
+        "cached": "19.60044134946979"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F30",
+        "formula": "D30/E30",
+        "cached": "28027.8382616553"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D31",
+        "formula": "VLOOKUP(A31,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E31",
+        "formula": "(1-(1+C31)^(-B31))/C31",
+        "cached": "15.372451026882842"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F31",
+        "formula": "D31/E31",
+        "cached": "35736.526272830575"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D32",
+        "formula": "VLOOKUP(A32,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "549358"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E32",
+        "formula": "(1-(1+C32)^(-B32))/C32",
+        "cached": "12.409041183505861"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F32",
+        "formula": "D32/E32",
+        "cached": "44270.78546005701"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D33",
+        "formula": "VLOOKUP(A33,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E33",
+        "formula": "(1-(1+C33)^(-B33))/C33",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F33",
+        "formula": "D33/E33",
+        "cached": "69844.06014724835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D34",
+        "formula": "VLOOKUP(A34,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E34",
+        "formula": "(1-(1+C34)^(-B34))/C34",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F34",
+        "formula": "D34/E34",
+        "cached": "77156.7536912196"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D35",
+        "formula": "VLOOKUP(A35,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E35",
+        "formula": "(1-(1+C35)^(-B35))/C35",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F35",
+        "formula": "D35/E35",
+        "cached": "84826.23808492022"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D36",
+        "formula": "VLOOKUP(A36,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E36",
+        "formula": "(1-(1+C36)^(-B36))/C36",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F36",
+        "formula": "D36/E36",
+        "cached": "40046.0431348871"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D37",
+        "formula": "VLOOKUP(A37,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E37",
+        "formula": "(1-(1+C37)^(-B37))/C37",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F37",
+        "formula": "D37/E37",
+        "cached": "47807.24956681882"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D38",
+        "formula": "VLOOKUP(A38,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E38",
+        "formula": "(1-(1+C38)^(-B38))/C38",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F38",
+        "formula": "D38/E38",
+        "cached": "56237.79487101983"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D39",
+        "formula": "VLOOKUP(A39,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E39",
+        "formula": "(1-(1+C39)^(-B39))/C39",
+        "cached": "19.60044134946979"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F39",
+        "formula": "D39/E39",
+        "cached": "30396.458394857345"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D40",
+        "formula": "VLOOKUP(A40,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E40",
+        "formula": "(1-(1+C40)^(-B40))/C40",
+        "cached": "15.372451026882842"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F40",
+        "formula": "D40/E40",
+        "cached": "38756.60419786749"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D41",
+        "formula": "VLOOKUP(A41,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "595784"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E41",
+        "formula": "(1-(1+C41)^(-B41))/C41",
+        "cached": "12.409041183505861"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F41",
+        "formula": "D41/E41",
+        "cached": "48012.08982946386"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D42",
+        "formula": "VLOOKUP(A42,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E42",
+        "formula": "(1-(1+C42)^(-B42))/C42",
+        "cached": "8.530202836775835"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F42",
+        "formula": "D42/E42",
+        "cached": "75555.76489006494"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D43",
+        "formula": "VLOOKUP(A43,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E43",
+        "formula": "(1-(1+C43)^(-B43))/C43",
+        "cached": "7.721734929184818"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F43",
+        "formula": "D43/E43",
+        "cached": "83466.47559268658"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D44",
+        "formula": "VLOOKUP(A44,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E44",
+        "formula": "(1-(1+C44)^(-B44))/C44",
+        "cached": "7.0235815409326054"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F44",
+        "formula": "D44/E44",
+        "cached": "91763.15477280288"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D45",
+        "formula": "VLOOKUP(A45,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E45",
+        "formula": "(1-(1+C45)^(-B45))/C45",
+        "cached": "14.877474860455516"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F45",
+        "formula": "D45/E45",
+        "cached": "43320.92684042126"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D46",
+        "formula": "VLOOKUP(A46,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E46",
+        "formula": "(1-(1+C46)^(-B46))/C46",
+        "cached": "12.462210342539992"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F46",
+        "formula": "D46/E46",
+        "cached": "51716.828899923676"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D47",
+        "formula": "VLOOKUP(A47,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E47",
+        "formula": "(1-(1+C47)^(-B47))/C47",
+        "cached": "10.594014245516165"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F47",
+        "formula": "D47/E47",
+        "cached": "60836.80699908273"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D48",
+        "formula": "VLOOKUP(A48,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E48",
+        "formula": "(1-(1+C48)^(-B48))/C48",
+        "cached": "19.60044134946979"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F48",
+        "formula": "D48/E48",
+        "cached": "32882.21874745869"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D49",
+        "formula": "VLOOKUP(A49,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E49",
+        "formula": "(1-(1+C49)^(-B49))/C49",
+        "cached": "15.372451026882842"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F49",
+        "formula": "D49/E49",
+        "cached": "41926.04021784873"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "D50",
+        "formula": "VLOOKUP(A50,'HUD Limits'!$A$6:$B$10,2,FALSE)",
+        "cached": "644506"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "E50",
+        "formula": "(1-(1+C50)^(-B50))/C50",
+        "cached": "12.409041183505861"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet6.xml",
+        "cell": "F50",
+        "formula": "D50/E50",
+        "cached": "51938.420581332226"
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "F6",
+        "formula": "IF(OR(C6=\"\",D6=\"\"),\"\",C6+D6*'Housing Model'!$B$10)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "G6",
+        "formula": "IF(OR(F6=\"\",E6=\"\",E6=0),\"\",F6/(E6*'Housing Model'!$B$10))",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "F7",
+        "formula": "IF(OR(C7=\"\",D7=\"\"),\"\",C7+D7*'Housing Model'!$B$10)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "G7",
+        "formula": "IF(OR(F7=\"\",E7=\"\",E7=0),\"\",F7/(E7*'Housing Model'!$B$10))",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "F8",
+        "formula": "IF(OR(C8=\"\",D8=\"\"),\"\",C8+D8*'Housing Model'!$B$10)",
+        "cached": ""
+      },
+      {
+        "sheet_xml": "xl/worksheets/sheet7.xml",
+        "cell": "G8",
+        "formula": "IF(OR(F8=\"\",E8=\"\",E8=0),\"\",F8/(E8*'Housing Model'!$B$10))",
+        "cached": ""
+      }
+    ]
+  }
+]

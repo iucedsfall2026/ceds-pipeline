@@ -1,0 +1,40 @@
+Cherokee & White Earth Nations CEDS
+
+Client: IU Innovates
+Sponsor: Kyle Stirling
+Status: Continuing
+
+The U.S. Economic Development Administration (EDA) uses the Comprehensive Economic
+Development Strategy (CEDS) process to help regions and Tribal organizations assess their
+economic conditions, identify priorities, coordinate stakeholders, and plan for long-term growth
+and resilience. A CEDS is meant to be more than a static report: it brings together local data,
+community input, infrastructure needs, economic strengths and weaknesses, and future
+investment priorities into a practical development roadmap.
+
+For the Cherokee Nation, this kind of planning can also involve questions about land, workforce,
+broadband, transportation, water, and energy infrastructure. As energy reliability and resilience
+become increasingly important to economic development, technologies such as Battery Energy
+Storage Systems (BESS) may offer new options to support critical infrastructure, manage
+energy costs, and enable future growth.
+
+This project will explore how data science can support economic development and infrastructure
+planning for the Cherokee Nation by combining a CEDS-style planning framework with analysis
+of energy infrastructure and battery storage opportunities. Students may examine local assets
+and infrastructure gaps, identify development opportunities, and evaluate where centralized or
+distributed BESS could improve resilience, energy economics, or support future investment. The
+work will emphasize Tribal priorities, responsible data use, and transparent comparisons of
+costs, benefits, and risks. Rather than producing another standalone report, the goal is to create
+a reusable decision-support framework with initial dashboards, analytical models, and
+recommendations that can help the Cherokee Nation evaluate economic and energy
+investments and potentially be adapted for other Tribal communities.
+
+
+
+
+Useful Links
+
+   ●​ EDA: Comprehensive Economic Development Strategy Overview
+   ●​ EDA: CEDS Content
+   ●​ White Earth Nation: Economic Development — background on White Earth’s
+       economic-development goals and priorities.
+

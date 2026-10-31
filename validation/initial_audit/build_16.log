@@ -1,0 +1,15 @@
+Stage 6D Part 1 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/ceds
+{
+  "output_counts": {
+    "CEDS_ACTION_CANDIDATES.csv": 9,
+    "CEDS_ACTION_EVIDENCE_LINKS.csv": 29,
+    "CEDS_CANDIDATE_KPIS.csv": 15,
+    "CEDS_VALIDATION_BACKLOG.csv": 9,
+    "CEDS_SWOT_EVIDENCE_INPUTS.csv": 17
+  },
+  "actions_by_nation": {
+    "Cherokee": 6,
+    "White Earth": 3
+  },
+  "checks": "PASS_SOURCE_KEYS_EVIDENCE_IDS_ACTION_GROUPS_KPI_KEYS_NO_APPROVAL_OR_INVENTED_TARGETS"
+}

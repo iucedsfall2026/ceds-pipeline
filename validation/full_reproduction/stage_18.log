@@ -1,0 +1,15 @@
+Stage 7 pilot validation completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage7/pilot_validation
+{
+  "outputs": {
+    "PILOT_EVIDENCE_TRACE.csv": 11,
+    "PILOT_REQUEST_GATES.csv": 19,
+    "PILOT_READINESS.csv": 2,
+    "pilot_dossiers": 2
+  },
+  "readiness": {
+    "CH_ENERGY": "0/7 P0 documented",
+    "WE_HOUSING": "0/7 P0 documented"
+  },
+  "request_input_created": true,
+  "checks": "PASS_ACTION_LINKS_EVIDENCE_SHA256_ACS_VALUES_ALTERNATIVES_GATE_KEYS_NO_APPROVAL"
+}

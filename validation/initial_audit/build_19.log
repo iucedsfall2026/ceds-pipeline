@@ -1,0 +1,12 @@
+Stage 7 public scenario foundation completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios
+{
+  "outputs": {
+    "public_reference_sources": 3,
+    "scenario_inputs": 7,
+    "scenario_results": 7,
+    "generic_break_even_sensitivity": 18
+  },
+  "assumptions_input_created": false,
+  "conditional_financial_scenarios_calculated": 0,
+  "checks": "PASS_STAGE6_ACTION_KEYS_PILOT_TRACE_INPUT_IDS_SOURCE_PROVENANCE_NO_AUTO_DEFAULTS_NO_PROJECT_APPROVAL"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage1.py",
+    "exit_code": 0
+  },
+  {
+    "step": 2,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage2.py",
+    "exit_code": 0
+  },
+  {
+    "step": 3,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage3.py",
+    "exit_code": 0
+  },
+  {
+    "step": 4,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage4.py",
+    "exit_code": 0
+  },
+  {
+    "step": 5,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage5.py",
+    "exit_code": 0
+  },
+  {
+    "step": 6,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6a.py",
+    "exit_code": 0
+  },
+  {
+    "step": 7,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6a_part2.py",
+    "exit_code": 0
+  },
+  {
+    "step": 8,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6a_part3.py",
+    "exit_code": 0
+  },
+  {
+    "step": 9,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6a_part4.py",
+    "exit_code": 0
+  },
+  {
+    "step": 10,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6a_part5.py",
+    "exit_code": 0
+  },
+  {
+    "step": 11,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6b_cherokee_part1.py",
+    "exit_code": 0
+  },
+  {
+    "step": 12,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6b_cherokee_part2.py",
+    "exit_code": 0
+  },
+  {
+    "step": 13,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6b_cherokee_part3.py",
+    "exit_code": 0
+  },
+  {
+    "step": 14,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6c_white_earth_part1.py",
+    "exit_code": 0
+  },
+  {
+    "step": 15,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6c_white_earth_part2.py",
+    "exit_code": 0
+  },
+  {
+    "step": 16,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6d_part1.py",
+    "exit_code": 0
+  },
+  {
+    "step": 17,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage6d_part2.py",
+    "exit_code": 0
+  },
+  {
+    "step": 18,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage7_pilot_validation.py",
+    "exit_code": 0
+  },
+  {
+    "step": 19,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage7_public_scenarios.py",
+    "exit_code": 0
+  },
+  {
+    "step": 20,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage7_cherokee_bess_calibration.py",
+    "exit_code": 0
+  },
+  {
+    "step": 21,
+    "command": "python3 CEDS_Economic_Intelligence_Starter/scripts/build_stage7_white_earth_housing_calibration.py",
+    "exit_code": 0
+  }
+]

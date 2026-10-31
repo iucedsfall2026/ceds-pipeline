@@ -1,0 +1,15 @@
+Stage 7 White Earth public housing calibration completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios/white_earth_housing_calibration
+{
+  "outputs": {
+    "hud_tdc_limits": 5,
+    "public_ceiling_annualization": 45,
+    "alternative_methods": 3,
+    "housing_case_inputs": 3,
+    "conditional_results": 3,
+    "comparability_pairs": 3
+  },
+  "input_template_created": true,
+  "conditional_cost_cases_calculated": 0,
+  "comparison_pairs_qualified": 0,
+  "checks": "PASS_STAGE6_ALTERNATIVE_KEYS_ACS_FINDING_HUD_WHITE_EARTH_2025_CEILINGS_NO_UNSOURCED_PROJECT_COSTS_NO_RANKING"
+}

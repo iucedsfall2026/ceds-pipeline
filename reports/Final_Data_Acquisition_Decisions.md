@@ -1,0 +1,25 @@
+# Final data and acquisition decisions
+
+This addendum updates the API feasibility/missing-data registers without silently replacing staged datasets. Documentation rechecked 2026-10-21. Documentation verification is not a successful live data request. Exact original downloads, requests and previous comparison logs remain in the release.
+
+| Source | Verified method and access | Decision and precise limitation |
+|---|---|---|
+| Census NAICS | Official bulk XLSX: https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx | Downloaded and hashed; all 31 mappings touching construction retain the sector boundary. Integrated as external official evidence; acquisition script accepts a new destination, never replaces pinned inputs. |
+| Census ACS | https://www.census.gov/data/developers/data-sets/acs-5year/2024.html documents https://api.census.gov/data/2024/acs/acs5 and supported-geography metadata | Existing estimates/MOEs already sufficient for current cases. No new live refresh executed. Confirm area code/name/vintage and annotations; keys in current examples are not proof that every unauthenticated query is impossible. |
+| Census CBP | https://api.census.gov/data/2023/cbp.html documents county paid-employee establishment data | Direct tribal ownership unavailable. Same-source county benchmark is preferable to mixing universes. No new live CBP query executed. |
+| BLS QCEW | https://www.bls.gov/cew/additional-resources/open-data/csv-data-slices.htm; public annual CSV slices | Previously downloaded Oklahoma/Adair/Becker checks retained. Suppression and ownership/year/NAICS matching still gate comparisons; no imputation of suppressed employment. |
+| Census LEHD | https://lehd.ces.census.gov/data/ links LODES state gzip bulk files/crosswalks | Interstate OD main/auxiliary coverage remains incomplete. Full block aggregation would require matched vintages and job types. Current regional series are context, not tribal commute access or household causality. |
+| EIA | https://www.eia.gov/opendata/documentation.php; version-2 REST route metadata and API key | No new acquisition: utility/state data cannot supply missing facility loads, tariffs or outage benefits. EIA-860 bulk data are a separate method. |
+| HUD CHAS | https://www.huduser.gov/portal/dataset/chas-api.html; bearer-token GET base https://www.huduser.gov/hudapi/public/chas | Documentation lists nation/state/county/MCD/place summary levels, not a direct AIAN-area option. Do not substitute county totals for White Earth. Token and appropriate geography unavailable; no request executed. |
+| HUD TDC | Official 2025 PDF retained in prior references | Five ceilings remain regulatory references, not project quotes. No fresh ceiling treated as a local cost. |
+| FEMA NRI | https://www.fema.gov/about/openfema/data-sets/national-risk-index-data | Final documentation recheck returned HTTP 403. Retain earlier documented bulk method; current download availability NOT VERIFIED in this pass. No new hazard values integrated and no invented endpoint. |
+| FCC | https://help.bdc.fcc.gov/hc/en-us/articles/6789299021723-Key-Reference-Documents links Public Data API Swagger and download specifications | Documentation verified; no live query or licensed Fabric acquired. Subscription is not availability, affordability, speed or service quality. A location-level denominator and compatible rights/geography are required. |
+| USAspending | https://api.usaspending.gov/docs/ links official endpoint specifications; award search is POST | No new query: unresolved recipient/entity attribution is the binding gap. The 5,688 staged candidates cannot become tribal receipts, budgets or available funding without reconciliation. |
+
+## Inflation and price basis
+
+Census guidance https://www.census.gov/programs-surveys/acs/guidance/comparing-acs-data/2024.html requires income comparisons in common-year dollars and specifies R-CPI-U-RS. BLS https://www.bls.gov/cpi/research-series/r-cpi-u-rs-home.htm describes the series and a 2026 correction. No additional deflator was silently transcribed into data_model. Context clearly labels release-year dollars and makes no real-growth claim. A future real-income comparison should use nonoverlapping windows, verified area continuity, a pinned corrected deflator and appropriately scaled uncertainty. This is useful contextual enrichment, but does not resolve housing condition or energy feasibility.
+
+## Priority for new authorized evidence
+
+First validate the economic question and service definition with Kyle and a Nation-designated planning lead. Then request minimum necessary facility/property records under the Nation's access and retention rules. Public planning statements do not authorize private collection. Obtain written confirmation of rights, source owner, observation period and permitted aggregation. Reconcile sample records against meters, invoices, inspection or administrative records; review uncertainty and omissions with local technical staff; document acceptance or disagreement. Only then compare actual service-equivalent alternatives. Names, targets, owners, budget and adoption remain unconfirmed.

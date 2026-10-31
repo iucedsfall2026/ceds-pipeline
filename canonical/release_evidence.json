@@ -1,0 +1,31 @@
+{
+  "tulsa": {
+    "area": "Tulsa",
+    "start": 1458.0,
+    "end": 1593.0,
+    "change": 135.0,
+    "growth": 0.09259259259259256,
+    "start_share": 0.5785714285714286,
+    "net_change_share": 0.5947136563876652,
+    "evidence_class": "Derived from data_model CBP observations",
+    "limitation": "Establishments, not jobs, tribal ownership or BESS demand"
+  },
+  "rest": {
+    "area": "Other 13 counties",
+    "start": 1062.0,
+    "end": 1154.0,
+    "change": 92.0,
+    "growth": 0.08662900188323919,
+    "start_share": 0.42142857142857143,
+    "net_change_share": 0.4052863436123348,
+    "evidence_class": "Derived from data_model CBP observations",
+    "limitation": "Establishments, not jobs, tribal ownership or BESS demand"
+  },
+  "construction_concordance_rows": 31,
+  "construction_boundary_preserved": true,
+  "scope": "Sector 23 boundary only. Does not validate other sectors, county boundaries, firm reclassification or ownership.",
+  "source_url": "https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx",
+  "source_sha256": "76ed2d5bc8cd3443dc86f0c3225b83e6d187f3fc47d4c5696c911a3234f1716f",
+  "source_class": "External official bulk XLSX, not REST API or data_model",
+  "retrieved": "2026-10-21"
+}

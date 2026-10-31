@@ -1,0 +1,10 @@
+Stage 6B Cherokee Part 2 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee
+{
+  "outputs": {
+    "CHEROKEE_SECTOR_ECONOMIC_ASSESSMENT.csv": 5,
+    "CHEROKEE_FEASIBILITY_GATE_REGISTER.csv": 9,
+    "CHEROKEE_STAGE6B_PART2_ASSESSMENT.md": "GENERATED"
+  },
+  "qcew_valid_windows": 2,
+  "checks": "PASS_INPUT_HASHES_CBP_ENDPOINTS_AND_SHARES_QCEW_COVERAGE_NO_RANKING"
+}

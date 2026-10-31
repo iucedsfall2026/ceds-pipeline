@@ -1,0 +1,2 @@
+# Python 3.12.14 tested. Standard library only for the supported release pipeline.
+# Excel authoring dependency and runtime requirements: DEPENDENCIES.md

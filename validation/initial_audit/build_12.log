@@ -1,0 +1,10 @@
+Stage 6B Cherokee Part 2 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee
+{
+  "outputs": {
+    "CHEROKEE_SECTOR_ECONOMIC_ASSESSMENT.csv": 5,
+    "CHEROKEE_FEASIBILITY_GATE_REGISTER.csv": 9,
+    "CHEROKEE_STAGE6B_PART2_ASSESSMENT.md": "GENERATED"
+  },
+  "qcew_valid_windows": 2,
+  "checks": "PASS_INPUT_HASHES_CBP_ENDPOINTS_AND_SHARES_QCEW_COVERAGE_NO_RANKING"
+}

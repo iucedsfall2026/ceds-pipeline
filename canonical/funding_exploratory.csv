@@ -1,0 +1,13 @@
+nation,award_group,amount_field,candidate_count,reported_candidate_usd,missing_amounts,negative_records,status,period,restriction
+Cherokee,contracts,Award Amount,4472,7690220067.4,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+Cherokee,direct_payments,Award Amount,9,1232828.75,0,1,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+Cherokee,grants,Award Amount,699,2140491701.91,0,3,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+Cherokee,loans,Loan Value,6,998575.0,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+Cherokee,loans,Subsidy Cost,6,1017918.59,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+Cherokee,other_financial_assistance,Award Amount,39,8422519663.2,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,contracts,Award Amount,20,9159978.42,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,direct_payments,Award Amount,23,966414.86,0,8,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,grants,Award Amount,309,341437976.91,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,loans,Loan Value,5,665240.5,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,loans,Subsidy Cost,5,676682.63,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"
+White_Earth,other_financial_assistance,Award Amount,106,371991245.48,0,0,PROVISIONAL_UNVERIFIED_RECIPIENTS,Multiyear search-window stock; not fiscal-year spending,"Not confirmed receipts, available budget or economic impact"

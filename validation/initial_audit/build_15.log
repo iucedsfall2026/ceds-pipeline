@@ -1,0 +1,13 @@
+Stage 6C White Earth Part 2 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/white_earth
+{
+  "outputs": {
+    "WHITE_EARTH_DEVELOPMENT_ALTERNATIVES.csv": 9,
+    "WHITE_EARTH_FEASIBILITY_GATES.csv": 9,
+    "WHITE_EARTH_SEQUENCE_DEPENDENCIES.csv": 9,
+    "WHITE_EARTH_CANDIDATE_KPIS.csv": 9,
+    "WHITE_EARTH_CONDITIONAL_SCENARIO_RESULTS.csv": 9
+  },
+  "conditional_financial_scenarios_calculated": 0,
+  "project_input_created": false,
+  "checks": "PASS_PART1_SHA256_KEYS_NO_PROJECT_VALUES_IMPUTED_NO_RANKING_NO_CAUSAL_CLAIMS"
+}

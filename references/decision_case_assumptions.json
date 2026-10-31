@@ -1,0 +1,7 @@
+{
+  "distributed_capital_premium": 0.20,
+  "class": "D analyst illustration",
+  "meaning": "Distributed BESS capital relative to centralized capital minus one. Not a quote or observed technology premium.",
+  "conditions": "Equal service, analysis life, discount rate and FOM fraction. Incremental charging, dispatch, replacement, controls, interconnection, taxes and residual differences must be added for a real appraisal.",
+  "housing": "Uses existing synthetic rehabilitation/assistance values, equal household service and shared life/rate. Switching value is an indifference cost, not a budget or recommendation."
+}

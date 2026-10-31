@@ -1,0 +1,99 @@
+nation,year,category,units,moe90_units,variable,geography,period
+Cherokee,2018,For rent,5022.0,328.0,B25004_002E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,"Rented, unoccupied",500.0,125.0,B25004_003E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,For sale,3627.0,295.0,B25004_004E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,"Sold, unoccupied",1877.0,177.0,B25004_005E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,Seasonal / occasional,12933.0,383.0,B25004_006E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,Migrant workers,38.0,31.0,B25004_007E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2018,Other vacant,17869.0,520.0,B25004_008E,"Cherokee OTSA, OK",2014-2018
+Cherokee,2019,For rent,4900.0,329.0,B25004_002E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,"Rented, unoccupied",432.0,117.0,B25004_003E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,For sale,3269.0,263.0,B25004_004E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,"Sold, unoccupied",1985.0,220.0,B25004_005E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,Seasonal / occasional,12837.0,374.0,B25004_006E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,Migrant workers,16.0,18.0,B25004_007E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2019,Other vacant,18769.0,706.0,B25004_008E,"Cherokee OTSA, OK",2015-2019
+Cherokee,2020,For rent,4667.0,382.0,B25004_002E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,"Rented, unoccupied",396.0,100.0,B25004_003E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,For sale,2674.0,279.0,B25004_004E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,"Sold, unoccupied",1947.0,244.0,B25004_005E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,Seasonal / occasional,12412.0,439.0,B25004_006E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,Migrant workers,23.0,24.0,B25004_007E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2020,Other vacant,19700.0,675.0,B25004_008E,"Cherokee OTSA, OK",2016-2020
+Cherokee,2021,For rent,4255.0,319.0,B25004_002E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,"Rented, unoccupied",432.0,108.0,B25004_003E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,For sale,2343.0,264.0,B25004_004E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,"Sold, unoccupied",1585.0,193.0,B25004_005E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,Seasonal / occasional,11095.0,339.0,B25004_006E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,Migrant workers,44.0,40.0,B25004_007E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2021,Other vacant,19115.0,599.0,B25004_008E,"Cherokee OTSA, OK",2017-2021
+Cherokee,2022,For rent,3782.0,302.0,B25004_002E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,"Rented, unoccupied",480.0,123.0,B25004_003E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,For sale,2047.0,209.0,B25004_004E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,"Sold, unoccupied",1225.0,177.0,B25004_005E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,Seasonal / occasional,10777.0,366.0,B25004_006E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,Migrant workers,60.0,45.0,B25004_007E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2022,Other vacant,19080.0,596.0,B25004_008E,"Cherokee OTSA, OK",2018-2022
+Cherokee,2023,For rent,3373.0,290.0,B25004_002E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,"Rented, unoccupied",448.0,113.0,B25004_003E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,For sale,1784.0,225.0,B25004_004E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,"Sold, unoccupied",1094.0,150.0,B25004_005E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,Seasonal / occasional,10299.0,451.0,B25004_006E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,Migrant workers,59.0,52.0,B25004_007E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2023,Other vacant,18409.0,540.0,B25004_008E,"Cherokee OTSA, OK",2019-2023
+Cherokee,2024,For rent,2983.0,321.0,B25004_002E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,"Rented, unoccupied",399.0,99.0,B25004_003E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,For sale,1581.0,213.0,B25004_004E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,"Sold, unoccupied",1084.0,141.0,B25004_005E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,Seasonal / occasional,9973.0,396.0,B25004_006E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,Migrant workers,50.0,51.0,B25004_007E,"Cherokee OTSA, OK",2020-2024
+Cherokee,2024,Other vacant,17533.0,571.0,B25004_008E,"Cherokee OTSA, OK",2020-2024
+White Earth,2018,For rent,68.0,16.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,"Rented, unoccupied",3.0,5.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,For sale,20.0,10.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,"Sold, unoccupied",6.0,7.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,Seasonal / occasional,1526.0,45.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,Migrant workers,2.0,4.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2018,Other vacant,431.0,33.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2014-2018
+White Earth,2019,For rent,58.0,14.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,"Rented, unoccupied",7.0,6.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,For sale,18.0,13.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,"Sold, unoccupied",7.0,5.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,Seasonal / occasional,1516.0,46.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,Migrant workers,4.0,4.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2019,Other vacant,417.0,41.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2015-2019
+White Earth,2020,For rent,58.0,15.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,"Rented, unoccupied",6.0,6.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,For sale,25.0,12.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,"Sold, unoccupied",3.0,3.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,Seasonal / occasional,1483.0,65.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,Migrant workers,3.0,3.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2020,Other vacant,412.0,41.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2016-2020
+White Earth,2021,For rent,41.0,12.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,"Rented, unoccupied",4.0,5.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,For sale,23.0,11.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,"Sold, unoccupied",4.0,4.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,Seasonal / occasional,1410.0,77.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,Migrant workers,3.0,3.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2021,Other vacant,361.0,32.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2017-2021
+White Earth,2022,For rent,49.0,14.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,"Rented, unoccupied",3.0,5.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,For sale,22.0,10.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,"Sold, unoccupied",3.0,4.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,Seasonal / occasional,1377.0,74.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,Migrant workers,3.0,3.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2022,Other vacant,289.0,35.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2018-2022
+White Earth,2023,For rent,51.0,15.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,"Rented, unoccupied",9.0,7.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,For sale,22.0,13.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,"Sold, unoccupied",5.0,6.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,Seasonal / occasional,1328.0,66.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,Migrant workers,2.0,3.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2023,Other vacant,278.0,32.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2019-2023
+White Earth,2024,For rent,51.0,15.0,B25004_002E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,"Rented, unoccupied",7.0,6.0,B25004_003E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,For sale,12.0,10.0,B25004_004E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,"Sold, unoccupied",7.0,5.0,B25004_005E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,Seasonal / occasional,1315.0,73.0,B25004_006E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,Migrant workers,1.0,4.0,B25004_007E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024
+White Earth,2024,Other vacant,286.0,34.0,B25004_008E,"White Earth Reservation and Off-Reservation Trust Land, MN",2020-2024

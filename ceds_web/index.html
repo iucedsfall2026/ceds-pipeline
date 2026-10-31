@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEDS | Economic Intelligence</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="brandicon">↗</div><div><strong>CEDS</strong><span>ECONOMIC INTELLIGENCE</span></div></div>
+    <div class="smallhead">NATION</div>
+    <div class="nation-switch" role="group" aria-label="Select research area">
+      <button class="nation active" id="nation-cherokee" data-nation="Cherokee">Cherokee</button>
+      <button class="nation" id="nation-white" data-nation="White Earth">White Earth</button>
+    </div>
+    <div class="smallhead">WORKSPACE</div>
+    <nav id="navigation" aria-label="Dashboard navigation">
+      <button class="nav active" data-page="overview"><span>◫</span> Executive overview</button>
+      <button class="nav" data-page="economy"><span>▥</span> Industry & economy</button>
+      <button class="nav" data-page="housing"><span>⌂</span> Housing & access</button>
+      <button class="nav" data-page="workforce"><span>⌁</span> Workforce</button>
+      <button class="nav" data-page="scenario"><span>⟷</span> Scenario lab</button>
+      <button class="nav" data-page="case"><span>⇢</span> Evidence → decision</button>
+      <button class="nav" data-page="ceds"><span>◈</span> SWOT, actions & KPIs</button>
+      <button class="nav" data-page="evidence"><span>☷</span> Data & provenance</button>
+    </nav>
+    <div class="sidebottom"><div class="signal"><i></i><span>CONNECTED TO LOCAL PIPELINE</span></div><div class="tiny">Python + canonical CSV / JSON</div><div class="tiny">No Excel used as a data source</div></div>
+  </aside>
+  <main class="main">
+    <div class="topline"><div class="breadcrumb">RESEARCH PLATFORM <span> / </span> <strong id="crumb">OVERVIEW</strong></div><div class="topright"><span class="updated" id="updated">Reading canonical data…</span><button class="btn btn-ghost" id="reload-btn">↻ Reload results</button><button class="btn btn-primary" id="rebuild-btn">▶ Rebuild from pipeline</button></div></div>
+    <div class="maincontent">
+      <div class="eyebrow">IU DATA SCIENCE CAPSTONE · FALL 2026 · LOCAL PROTOTYPE</div>
+      <h1 id="pagetitle">Economic development intelligence</h1>
+      <p class="page-subtitle" id="subtitle">An auditable view of economic conditions, development questions, and conditional decisions.</p>
+      <div class="notice"><span>ⓘ</span><div><strong>Research decision-support, not an adopted CEDS.</strong> All Tribal priorities, investment costs, approval, and project-specific benefits require authorized validation. Statistical geography is not a measure of Tribal ownership.</div></div>
+      <div id="view" aria-live="polite"><div class="loading">Loading pipeline outputs…</div></div>
+      <footer>CEDS Economic Intelligence · Public-data research prototype · Source: <code>canonical/</code> · Prepared-data snapshots, not live agency APIs</footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/app.js" defer></script>
+</body>
+</html>

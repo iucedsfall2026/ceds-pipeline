@@ -1,0 +1,17 @@
+nation_context,year,geography_scope,reference_counties,qcew_all_ownership_jobs,cbp_establishments,cbp_status,interpretation_warning
+Cherokee,2018,SELECTED_COUNTY_REGION_ONLY,14,515886,28673,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2019,SELECTED_COUNTY_REGION_ONLY,14,524125,28829,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2020,SELECTED_COUNTY_REGION_ONLY,14,500027,28823,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2021,SELECTED_COUNTY_REGION_ONLY,14,504316,29222,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2022,SELECTED_COUNTY_REGION_ONLY,14,517726,29525,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2023,SELECTED_COUNTY_REGION_ONLY,14,530096,29767,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2024,SELECTED_COUNTY_REGION_ONLY,14,535750,,NOT_AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+Cherokee,2025,SELECTED_COUNTY_REGION_ONLY,14,540823,,NOT_AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2018,SELECTED_COUNTY_REGION_ONLY,3,19008,1241,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2019,SELECTED_COUNTY_REGION_ONLY,3,19106,1240,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2020,SELECTED_COUNTY_REGION_ONLY,3,17637,1233,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2021,SELECTED_COUNTY_REGION_ONLY,3,18708,1248,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2022,SELECTED_COUNTY_REGION_ONLY,3,19111,1269,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2023,SELECTED_COUNTY_REGION_ONLY,3,19397,1256,AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2024,SELECTED_COUNTY_REGION_ONLY,3,19645,,NOT_AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment
+White Earth,2025,SELECTED_COUNTY_REGION_ONLY,3,19955,,NOT_AVAILABLE,Regional county context; not tribal citizen or tribal enterprise employment

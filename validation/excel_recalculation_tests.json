@@ -1,0 +1,94 @@
+[
+  {
+    "nation": "Cherokee",
+    "test": "Base scenario",
+    "status": "PASS",
+    "actual": 0.1497946247010065,
+    "expected": 0.1497946247010065
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Zero discount rate",
+    "status": "PASS",
+    "actual": 0.10666666666666666,
+    "expected": 0.10666666666666666
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Year selector changes poverty",
+    "status": "PASS",
+    "actual": 0.18517096112827847,
+    "expected": 0.18517096112827847
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Invalid horizon blocks output",
+    "status": "PASS"
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Sensitivity base case",
+    "status": "PASS",
+    "actual": 0.149794624701,
+    "expected": 0.1497946247010065
+  },
+  {
+    "nation": "Cherokee",
+    "test": "Sensitivity zero-rate corner",
+    "status": "PASS",
+    "actual": 0.24,
+    "expected": 0.24000000000000002
+  },
+  {
+    "nation": "White Earth",
+    "test": "Base scenario",
+    "status": "PASS",
+    "actual": 19158.93886148835,
+    "expected": 19158.93886148835
+  },
+  {
+    "nation": "White Earth",
+    "test": "Zero discount rate",
+    "status": "PASS",
+    "actual": 12500,
+    "expected": 12500
+  },
+  {
+    "nation": "White Earth",
+    "test": "Year selector changes poverty",
+    "status": "PASS",
+    "actual": 0.23419882073031964,
+    "expected": 0.23419882073031964
+  },
+  {
+    "nation": "White Earth",
+    "test": "Alternative selector",
+    "status": "PASS",
+    "actual": 18000,
+    "expected": 18000
+  },
+  {
+    "nation": "White Earth",
+    "test": "Blank selected upfront input",
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Invalid horizon blocks output",
+    "status": "PASS"
+  },
+  {
+    "nation": "White Earth",
+    "test": "Sensitivity base case",
+    "status": "PASS",
+    "actual": 19158.93886148835,
+    "expected": 19158.93886148835
+  },
+  {
+    "nation": "White Earth",
+    "test": "Sensitivity zero-rate corner",
+    "status": "PASS",
+    "actual": 20000,
+    "expected": 20000
+  }
+]

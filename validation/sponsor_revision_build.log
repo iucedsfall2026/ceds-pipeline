@@ -1,0 +1,306 @@
+{
+  "acs_indicators": 168,
+  "provenance_rows": 369,
+  "candidate_awards": 5688,
+  "distinct_nation_awards": 5688,
+  "funding_conflicts": 0
+}
+Governance registers rebuilt; no approved targets or owners invented.
+Research, source, acceptance and qualitative registers written.
+{
+  "Cherokee": {
+    "start": 2520.0,
+    "end": 2747.0,
+    "net": 227.0,
+    "tulsa_change": 135.0,
+    "tulsa_share": 0.5947136563876652,
+    "non_tulsa_change": 92.0,
+    "growing_counties": 10,
+    "declining_counties": 4,
+    "threshold": 0.1497946247010065,
+    "premium": 0.2,
+    "incremental_threshold": 0.0299589249402013
+  },
+  "White Earth": {
+    "vacant": 1679.0,
+    "seasonal": 1315.0,
+    "nonseasonal": 364.0,
+    "nonseasonal_moe": 39.4715087119811,
+    "renter_burden_count": 267.0,
+    "not_computed": 109.0,
+    "computable_renters": 812.0,
+    "rehab_switch_capital": 137722.18519171016,
+    "rehab_capital_gap": 12277.81480828984,
+    "annual_cost_gap": 1158.93886148835
+  }
+}
+Inspect result written to file: /workspace/scratch/94163a005707/deliverable/CEDS_Excel_Decision_Support/workbooks/Cherokee_Economic_Intelligence.xlsx.inspect.ndjson
+Cherokee exported and rendered
+Inspect result written to file: /workspace/scratch/94163a005707/deliverable/CEDS_Excel_Decision_Support/workbooks/White_Earth_Development_Intelligence.xlsx.inspect.ndjson
+White Earth exported and rendered
+{
+  "tests": [
+    {
+      "test": "Unique indicator keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Two nations, seven releases, twelve indicators",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee seasonal denominator",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee renter burden computable universe",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee independent poverty MOE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth seasonal denominator",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth renter burden computable universe",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth independent poverty MOE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Finite values and nonnegative MOEs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 44-45 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 52 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 53 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 44-45 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 23 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 31-33 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 44-45 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 48-49 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 51 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 52 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 53 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 54 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 56 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 62 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 72 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 81 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 23 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 42 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 44-45 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 48-49 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 52 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 54 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 62 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 72 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 81 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence eleven sheets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence native charts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence no macros or external links",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence no stored formula errors",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence native sensitivity table",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence interactive validation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence independent Python discounted cash-flow sum",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence eleven sheets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence native charts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence no macros or external links",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence no stored formula errors",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "White_Earth_Development_Intelligence native sensitivity table",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence interactive validation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence independent Python discounted cash-flow sum",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Fourteen engine recalculation tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Canonical outputs deterministic on rebuild",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Original archive unchanged",
+      "status": "PASS",
+      "detail": "37670b8b2c843fd61818ac95c1f2e87223fc44c93c37bd2b0f909b458f19e537"
+    }
+  ],
+  "passed": 51,
+  "failed": 0,
+  "not_tested": [
+    "Desktop Microsoft Excel for Mac open/recalculation and rendering",
+    "Full agency re-download",
+    "Sponsor acceptance and community approval"
+  ]
+}

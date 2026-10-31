@@ -1,0 +1,12 @@
+Stage 6A Part 3 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/shared
+{
+  "outputs": {
+    "INFRASTRUCTURE_CONTEXT_STAGE6A_PART3.csv": 196,
+    "FUNDING_CANDIDATES_BY_AGENCY_STAGE6A_PART3.csv": 78,
+    "FUNDING_CANDIDATES_BY_RECIPIENT_STAGE6A_PART3.csv": 83,
+    "ECONOMIC_FINDINGS_CANDIDATES_PART3.csv": 9,
+    "DATA_GAPS_STAGE6A_PART3.csv": 6
+  },
+  "candidate_awards": 5688,
+  "funding_status": "ALL_FUNDING_MONETARY_RESULTS_EXPLORATORY_UNVERIFIED"
+}

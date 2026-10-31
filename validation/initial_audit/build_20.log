@@ -1,0 +1,12 @@
+Stage 7 Cherokee BESS public calibration completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios/cherokee_bess_calibration
+{
+  "outputs": {
+    "benchmarks": 7,
+    "normalized_break_even_cases": 9,
+    "duration_illustrations": 4,
+    "conditional_cases": 1
+  },
+  "case_template_created": false,
+  "financial_cases_calculated": 0,
+  "checks": "PASS_STAGE6_HASH_ALTERNATIVE_KEYS_SOURCE_2025_PROVENANCE_NO_INSTALLED_PRICE_IMPORTED"
+}

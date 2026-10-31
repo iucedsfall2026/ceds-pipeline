@@ -1,0 +1,17 @@
+Stage 6D Part 2 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/ceds
+{
+  "outputs": {
+    "CEDS_STRATEGIC_DIRECTION_PART2.csv": 9,
+    "CEDS_EVALUATION_FRAMEWORK_PART2.csv": 15,
+    "CEDS_DECISION_READINESS_PART2.csv": 9
+  },
+  "strategic_directions_by_nation": {
+    "Cherokee": 6,
+    "White Earth": 3
+  },
+  "candidate_kpis_by_nation": {
+    "Cherokee": 6,
+    "White Earth": 9
+  },
+  "checks": "PASS_PART1_HASHES_EVIDENCE_KEYS_ACTION_KPI_KEYS_PENDING_APPROVAL_NO_FABRICATED_TARGETS"
+}

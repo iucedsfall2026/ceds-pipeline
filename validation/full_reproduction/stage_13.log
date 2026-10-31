@@ -1,0 +1,11 @@
+Stage 6B Cherokee Part 3 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee
+{
+  "outputs": {
+    "CHEROKEE_PROJECT_READINESS_GATES.csv": 9,
+    "CHEROKEE_CONDITIONAL_CASHFLOW_RESULTS.csv": 9,
+    "CHEROKEE_ENERGY_EVIDENCE_REQUESTS.csv": 10
+  },
+  "conditional_scenarios_calculated": 0,
+  "scenario_input_created": true,
+  "checks": "PASS_SOURCE_PART2_HASHES_GATE_KEYS_NO_INVENTED_PROJECT_VALUES"
+}

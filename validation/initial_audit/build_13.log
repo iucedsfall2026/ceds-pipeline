@@ -1,0 +1,11 @@
+Stage 6B Cherokee Part 3 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee
+{
+  "outputs": {
+    "CHEROKEE_PROJECT_READINESS_GATES.csv": 9,
+    "CHEROKEE_CONDITIONAL_CASHFLOW_RESULTS.csv": 9,
+    "CHEROKEE_ENERGY_EVIDENCE_REQUESTS.csv": 10
+  },
+  "conditional_scenarios_calculated": 0,
+  "scenario_input_created": false,
+  "checks": "PASS_SOURCE_PART2_HASHES_GATE_KEYS_NO_INVENTED_PROJECT_VALUES"
+}

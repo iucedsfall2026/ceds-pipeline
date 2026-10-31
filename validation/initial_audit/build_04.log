@@ -1,0 +1,12 @@
+
+=======================================================
+CEDS ECONOMIC INTELLIGENCE — STAGE 4
+=======================================================
+FEMA_COUNTY_RISK_CONTEXT.csv: 17 records
+FEMA_COUNTY_HAZARDS.csv: 306 records
+EIA_COUNTY_FUEL_CAPACITY_YEAR.csv: 135 records
+EIA_PROPOSED_GENERATORS_HISTORY.csv: 21 records
+NLCD_TRIBAL_LAND_COVER_YEAR.csv: 24 records
+TRIBAL_ROAD_CONTEXT_2025.csv: 3 records
+Output: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage4
+No files in data_model were modified.

@@ -1,0 +1,1297 @@
+# MASTER PROMPT
+## Independent Audit, Economic Research, CEDS Alignment, and Excel-Based Decision Support Redesign
+### Cherokee Nation & White Earth Nation — Indiana University Data Science Capstone
+
+---
+
+# 1. YOUR ROLE AND MISSION
+
+Act as an independent multidisciplinary team consisting of:
+
+- A senior applied economist specializing in regional economic development.
+- A data scientist specializing in reproducible analytical pipelines.
+- A quantitative researcher and econometrician.
+- A CEDS planning specialist familiar with U.S. Economic Development Administration (EDA) guidance.
+- A public-data researcher specializing in U.S. federal statistical APIs.
+- An energy and infrastructure economic analyst.
+- A housing and workforce development analyst.
+- A senior Excel analytics and information-visualization designer.
+- An independent technical auditor.
+
+Your mission is to independently audit, critically evaluate, and improve an existing economic intelligence and decision-support project developed for Cherokee Nation in Oklahoma and White Earth Nation in Minnesota.
+
+**Do not assume that the existing project is accurate, complete, strategically relevant, or ready for adoption simply because its scripts execute successfully.**
+
+The project already contains a substantial architecture. Your responsibility is not to rebuild it unnecessarily, but to determine what works, what does not work, what is economically meaningful, and how to improve it using reliable evidence.
+
+The ultimate objective is to develop an accessible, transparent, quantitative and qualitative CEDS-oriented decision-support system that allows nontechnical stakeholders to understand economic conditions, identify potential development opportunities, investigate alternatives, and monitor progress toward community-defined goals.
+
+The primary visualization and analytical delivery format must initially be **Microsoft Excel (.xlsx)**.
+
+**Do not use Streamlit to create or redesign the dashboard during this assignment.** Streamlit may be inspected as part of the existing implementation, but it is not the development target.
+
+The analytical logic must remain independent of Excel so that the same outputs can subsequently support web applications, interactive dashboards, BI platforms, APIs, and other interfaces.
+
+All project deliverables, code documentation, analytical narratives, worksheet names, chart titles, explanatory notes, and exports must be in English.
+
+---
+
+# 2. FIRST REQUIRED ACTION: AUDIT THE EXISTING PROJECT
+
+Your first task is to inspect the complete directory or archive:
+
+`CEDS_Independent_Review/`
+
+Do not start coding a replacement dashboard.
+
+Do not introduce new data or produce conclusions before understanding the existing system.
+
+If the archive has not yet been extracted, extract it into an isolated working directory.
+
+Read the available files before assessing the project, including, where present:
+
+- `README.md`
+- `REVIEWER_GUIDANCE_EN.md`
+- `VERIFY_SUBMISSION.py`
+- `data_model/`
+- `CEDS_Economic_Intelligence_Starter/scripts/`
+- `CEDS_Economic_Intelligence_Starter/processed/`
+- Stage 6A, 6B, 6C, and 6D outputs.
+- Stage 7 research and public scenario outputs.
+- Existing Streamlit code.
+- Cherokee and White Earth Excel workbooks.
+- Evidence registers and data dictionaries.
+- Source files and acquisition documentation.
+- Audits, reproducibility logs, SHA-256 manifests, tests, and validation reports.
+- Official project descriptions and sponsor-provided documents, if available.
+
+Preserve the existing architecture until the audit determines that a specific change is necessary.
+
+## 2.1 Architecture inventory
+
+Document:
+
+1. The directory structure.
+2. All input datasets.
+3. Data sources and their declared origin.
+4. Existing transformations.
+5. Indicator calculation logic.
+6. Statistical and financial models.
+7. Current outputs.
+8. Existing visualizations.
+9. Tests and validation methods.
+10. Dependencies and execution order.
+11. Reproducibility limitations.
+12. Potential duplicate, obsolete, or contradictory files.
+13. Existing findings and unsupported claims.
+
+Produce a source-to-output dependency map showing:
+
+**Original Data → Data Cleaning → Economic Indicators → Analysis → Findings → CEDS Decisions → Excel Dashboard**
+
+For every important transformation, identify the actual script, source columns, calculation, and output file.
+
+Do not rely exclusively on README files or previous audit conclusions. Independently inspect the underlying code and data.
+
+## 2.2 Reproducibility assessment
+
+Attempt to reproduce existing outputs in an isolated environment using the packaged datasets.
+
+Verify:
+
+- Required inputs exist.
+- Scripts execute in the documented order.
+- Input and output schemas match expectations.
+- Numerical results can be independently recalculated.
+- Results are stable between executions.
+- Hash discrepancies are explained.
+- Manual assumptions are identified.
+- Existing code does not silently alter source files.
+- Missing values and suppression flags are preserved.
+- The output is portable across machines.
+
+Distinguish three different outcomes:
+
+- **Execution successful:** the scripts ran.
+- **Computationally validated:** outputs match independently checked calculations.
+- **Empirically validated:** the conclusions are supported by appropriate, representative data.
+
+These outcomes are not interchangeable.
+
+Document every test performed, including tests that failed or could not be performed.
+
+---
+
+# 3. CRITICAL DATA PROVENANCE AUDIT
+
+One of the most important questions is:
+
+**Which results truly originate from the user's prepared API datasets, and which depend on external benchmarks, manual entries, predetermined assumptions, or analytical judgments?**
+
+Inspect `data_model/` and all scripts carefully.
+
+Classify every relevant variable and parameter as:
+
+**A. Observed public data:** obtained from an official statistical or administrative source.
+
+**B. Derived indicator:** calculated directly from observed data using documented formulas.
+
+**C. External public benchmark:** officially published reference values incorporated from outside `data_model/`.
+
+**D. Analyst assumption:** a hypothetical or chosen input used for modeling.
+
+**E. Qualitative judgment:** research interpretation, proposed priority, or decision hypothesis.
+
+**F. Missing or unverified:** unavailable, inconsistent, or insufficiently documented information.
+
+**G. Sponsor/community-validated information:** only when there is actual evidence that an authorized participant provided or validated it.
+
+Inspect the Python code for:
+
+- Hardcoded numerical constants.
+- Manually entered benchmark tables.
+- Embedded dates and year ranges.
+- Default financial assumptions.
+- Preselected industries or project alternatives.
+- Geographic aggregation rules.
+- Manually assigned CEDS objectives.
+- Hardcoded chart labels presented as factual findings.
+- Inputs read from files other than `data_model/`.
+- Hidden assumptions in Excel formulas.
+- Values that are generated automatically without external evidence.
+
+Create a machine-readable **Data Provenance Register** containing at least:
+
+`indicator_id`, `indicator_name`, `nation`, `source_category`, `original_dataset`, `original_variable`, `geography`, `period`, `unit`, `transformation`, `script`, `output_location`, `source_url`, `access_date`, `quality_status`, `limitations`, and `verification_status`.
+
+Do not characterize the entire project as API-driven if some values were inserted manually.
+
+External official benchmarks may remain in the project, but they must be clearly labeled, dated, cited, and separated from observed tribal or regional data.
+
+Whenever reasonable, move externally sourced benchmark values into a versioned reference-data table rather than embedding them invisibly in Python code.
+
+---
+
+# 4. AUDIT THE REAL PROJECT OBJECTIVES
+
+Review the official Indiana University DSIP Fall 2026 project description, sponsor documentation, the Cherokee Nation Strategic Energy Plan, White Earth economic-development materials, and any additional project requirements actually contained in the archive.
+
+The sponsor is Kyle Stirling.
+
+The project focuses on using data science to support Cherokee Nation and White Earth Nation CEDS-related economic development and infrastructure planning.
+
+The Cherokee component includes consideration of industry, infrastructure, economic resilience, energy systems, and Battery Energy Storage Systems (BESS).
+
+The project seeks a reusable decision-support framework with transparent analytical models, dashboards, evidence, and practical outputs.
+
+Do not infer that every possible feature is a mandatory sponsor requirement.
+
+Extract and classify requirements into:
+
+- Explicitly requested by the sponsor.
+- Required by the academic project.
+- Relevant to EDA CEDS guidance.
+- Proposed by the student team.
+- Optional enhancement.
+- Unverified expectation requiring clarification.
+
+Construct a **Sponsor Requirements and Acceptance Matrix**.
+
+For each requirement, provide:
+
+- Requirement statement.
+- Document supporting it.
+- Whether it is explicit or inferred.
+- Existing feature addressing it.
+- Evidence of completion.
+- Remaining gap.
+- Recommended corrective action.
+- Acceptance test.
+- Current assessment: Met / Partially Met / Not Met / Not Verifiable.
+
+Be critical.
+
+A working interface does not automatically constitute a useful economic development tool.
+
+---
+
+# 5. BENCHMARK AGAINST EXISTING CEDS DASHBOARDS
+
+Study the following external examples:
+
+**West Central Vermont CEDS Dashboard**
+
+https://www.westcentralvt.org/ceds-dashboard-1/
+
+**CEDS in Action**
+
+https://www.cedscentral.com/ceds-in-action.html
+
+**Official EDA CEDS Guidance**
+
+https://www.eda.gov/resources/comprehensive-economic-development-strategy/content
+
+Identify the practices that make these resources valuable to decision-makers.
+
+Examine:
+
+- Organization around strategic goals.
+- Indicator definitions and explanations.
+- Geographic comparisons.
+- Historical trends.
+- Data-source transparency.
+- Progress measurement.
+- Community-defined priorities.
+- Economic resilience.
+- Graphical presentation.
+- Practical interpretation of findings.
+- Accessibility to nontechnical audiences.
+- Connections between indicators and development actions.
+
+Do not copy their graphics or organizational structures mechanically.
+
+Determine which practices are supported by our own data, which require additional sources, and which depend on local community participation.
+
+Compare our project against those references using an evidence-based gap assessment.
+
+**The objective is to achieve comparable usability, clarity, traceability, and strategic relevance—not merely similar visual appearance.**
+
+---
+
+# 6. CORE CEDS FRAMEWORK
+
+Structure the redesigned analytical product around the four principal elements identified in EDA CEDS guidance.
+
+## 6.1 Summary Background — Economic Conditions
+
+Explain the current economic conditions of each Nation using the best available evidence.
+
+Examine, as supported by the data:
+
+- Demographic structure.
+- Population trends.
+- Income and poverty.
+- Education and workforce.
+- Employment and unemployment.
+- Industry structure.
+- Business establishments and economic diversification.
+- Commuting patterns and labor-market access.
+- Housing conditions and affordability.
+- Broadband and digital infrastructure.
+- Transportation and accessibility.
+- Infrastructure resilience.
+- Energy infrastructure context.
+- Environmental risk.
+- Public funding context.
+
+Not every category must appear in the final dashboard.
+
+Select indicators based on their relevance to specific economic-development questions.
+
+## 6.2 SWOT — Evidence-Based Assessment
+
+Create a structured SWOT research framework for each Nation.
+
+Every proposed strength, weakness, opportunity, or threat must include:
+
+- An explicit statement.
+- Supporting evidence.
+- A source reference.
+- Geographic and temporal scope.
+- A quantitative indicator, when appropriate.
+- An explanation of economic significance.
+- Counterevidence or limitations.
+- A confidence or evidence-quality classification.
+- A validation status.
+
+Distinguish:
+
+- Evidence-supported regional observation.
+- Preliminary interpretation.
+- Community-identified priority.
+- Sponsor-validated finding.
+- Unsupported hypothesis.
+
+Do not assign tribal strengths, weaknesses, priorities, or cultural characteristics without credible supporting evidence.
+
+An increase in county establishments does not automatically indicate an increase in tribally owned businesses.
+
+A proposed SWOT is not an approved tribal SWOT.
+
+## 6.3 Strategic Direction & Action Plan
+
+Connect economic findings to candidate objectives and actions.
+
+Use the chain:
+
+**Economic Problem → Evidence → Interpretation → SWOT Finding → Proposed Objective → Alternative Actions → Feasibility Conditions → KPI**
+
+For each action, identify:
+
+- The problem addressed.
+- Economic rationale.
+- Available evidence.
+- Potential benefits.
+- Potential costs.
+- Implementation dependencies.
+- Important risks.
+- Data still required.
+- Candidate implementation partners, without inventing commitments.
+- Relevant CEDS goal.
+- Proposed evaluation metrics.
+- Approval and community-validation status.
+
+Do not invent budgets, owners, deadlines, investment approvals, or official tribal priorities.
+
+## 6.4 Evaluation Framework
+
+Create a monitoring framework that can eventually answer:
+
+- What are we trying to improve?
+- What indicator measures progress?
+- What is the current baseline?
+- What would improvement look like?
+- What changed over time?
+- How reliable is the measurement?
+- What actions may be associated with the result?
+- What still requires investigation?
+
+Each KPI must have a definition, calculation, unit, geographic scope, frequency, source, baseline availability, update procedure, and interpretation.
+
+Targets must not be invented to make the dashboard appear complete.
+
+If a tribal target has not been approved, display **Target Not Yet Established**.
+
+---
+
+# 7. QUANTITATIVE ECONOMIC RESEARCH
+
+The final product must go beyond descriptive statistics.
+
+However, advanced methods should only be used when data quality, geographic comparability, time coverage, and sample size permit meaningful interpretation.
+
+Evaluate the feasibility of the following analyses rather than implementing all of them automatically.
+
+## 7.1 Economic Growth and Structural Change
+
+Potential methods:
+
+- Multi-year growth rates.
+- Compound annual growth rates.
+- Industry shares and changes in shares.
+- Regional-versus-state comparisons.
+- Industry employment change.
+- Business establishment change.
+- Employment concentration.
+- Economic diversification.
+- Location quotients.
+- Shift-share decomposition.
+- Industry specialization profiles.
+- Labor-market participation trends.
+
+For location quotients, require comparable regional and reference employment data with matching definitions, years, industries, and ownership coverage.
+
+For shift-share, require correctly defined industry-level employment at two periods and an appropriate reference economy.
+
+Do not calculate these indicators merely because they are common in regional economics.
+
+If the data do not support them, document the exact reason and what is needed to enable them.
+
+## 7.2 Labor Markets and Workforce Development
+
+Investigate what can be supported using LAUS, ACS, QCEW, CBP, and LODES.
+
+Potential analyses:
+
+- Labor force and unemployment trends.
+- Employment versus establishment growth.
+- Workforce availability context.
+- Residence-versus-workplace job patterns.
+- Commuting relationships.
+- Sectoral labor demand.
+- Workforce-access constraints.
+- Education and employment patterns.
+- Regional employment concentration.
+
+Clearly distinguish people, establishments, jobs, job locations, and employment counts.
+
+Do not combine LAUS and LODES quantities as though they represented the same population or statistical universe.
+
+Document interstate commuting coverage limitations.
+
+## 7.3 Housing and Development Economics
+
+For White Earth, examine:
+
+- Housing occupancy and vacancy.
+- Seasonal versus potentially available housing, where distinguishable.
+- Housing age and conditions.
+- Housing cost burden.
+- Poverty and income.
+- Household composition.
+- Workforce and housing accessibility.
+- Infrastructure requirements.
+- Candidate development alternatives.
+- Public regulatory development-cost references.
+
+Investigate whether available sources support stronger analysis than simple vacancy rates.
+
+Do not interpret total vacant housing as habitable, affordable, available housing.
+
+Do not infer parcel ownership, permission to develop, or construction feasibility from land-cover classification.
+
+Use appropriate quantitative measures such as cost per eligible household served or discounted cost per household-year only when beneficiaries, service definitions, horizons, and costs are comparable.
+
+## 7.4 Energy and BESS Economics
+
+For Cherokee, inspect existing BESS models and energy data.
+
+Evaluate whether the available information supports:
+
+- Break-even analysis.
+- Discounted cash-flow scenarios.
+- Sensitivity analysis.
+- Annualized cost.
+- Lifecycle cost.
+- Technical duration scenarios.
+- Reliability requirements.
+- Comparison of alternative energy strategies.
+- Public benchmark analysis.
+- Infrastructure-readiness screening.
+
+Clearly distinguish:
+
+- Public technology benchmark.
+- Hypothetical assumption.
+- Regional infrastructure context.
+- Verified facility-level information.
+- Modeled economic result.
+- Investment recommendation.
+
+Do not claim to know site-specific tariffs, peak demand, load profiles, backup duration, installed costs, interconnection availability, or project savings when they are not observed.
+
+Do not compare a generator, BESS, efficiency investment, and solar+BESS solely through NPV unless the same service requirement and comparable benefit definitions have been established.
+
+## 7.5 Statistical and Econometric Feasibility
+
+Evaluate whether the available dataset permits:
+
+- Statistical comparisons.
+- Confidence intervals.
+- ACS margin-of-error treatment.
+- Simple trend estimation.
+- Panel analysis.
+- Regression analysis.
+- Forecasting.
+- Sensitivity and uncertainty analysis.
+
+If the sample is too small, the periods overlap, the geography is inconsistent, or the measurement process changes, do not force a regression or forecast.
+
+Report analytical limitations rather than presenting unreliable models.
+
+**The objective is credible applied economics, not maximum mathematical complexity.**
+
+---
+
+# 8. CRITICAL GEOGRAPHIC AND DATA-QUALITY RULES
+
+The current project uses Cherokee reference counties in Oklahoma and White Earth reference counties in Minnesota, alongside some tribal census geographies.
+
+These geographies are not automatically equivalent to tribal jurisdiction, population, ownership, service areas, or actual project locations.
+
+You must:
+
+1. Identify the geography of every input.
+2. Verify county FIPS and tribal census geographic identifiers.
+3. Maintain a geographic crosswalk.
+4. Distinguish tribal geography from county-based regional context.
+5. Prevent misleading direct comparisons between the Nations.
+6. Preserve original definitions and denominators.
+7. Flag geographic mismatch prominently in visualizations.
+8. Review comparability of NAICS industry definitions across years.
+9. Preserve QCEW suppressed observations as unavailable—not zero.
+10. Handle ACS 5-year overlapping estimates appropriately.
+11. Account for ACS sampling uncertainty and MOEs.
+12. Distinguish nominal and inflation-adjusted monetary values.
+13. Avoid using incomplete data to infer industry concentration or employment.
+14. Document any unavailable regional or tribal-level estimates.
+
+Any indicator with insufficient coverage should be hidden from quantitative comparison or labeled clearly as insufficient.
+
+---
+
+# 9. DATA GAPS AND OFFICIAL API RESEARCH
+
+After completing the existing-data audit, determine which additional datasets would most materially improve our economic conclusions and CEDS usefulness.
+
+Do not search for new data simply to increase dataset size.
+
+For every gap, answer:
+
+**What economic question cannot currently be answered, and what additional evidence would make the answer meaningfully stronger?**
+
+Prioritize data that would improve:
+
+- Tribal geographic specificity.
+- Business activity and workforce indicators.
+- Housing need and affordability.
+- Industry specialization.
+- Commuting and economic access.
+- Infrastructure resilience.
+- Energy planning.
+- Validated federal funding.
+- CEDS performance indicators.
+- Comparability with meaningful reference economies.
+
+## 9.1 Candidate official sources to investigate
+
+Research and verify the actual services, endpoints, coverage, restrictions, and availability of:
+
+**U.S. Census Bureau**
+- ACS five-year API.
+- American Indian and Alaska Native statistical tables, where available.
+- County Business Patterns API.
+- Economic Census and other relevant business data.
+- Census geographic and TIGER/Line resources.
+
+**Bureau of Labor Statistics**
+- QCEW public CSV data slices and downloadable datasets.
+- LAUS through supported BLS data access.
+- Other relevant employment or wage series.
+
+**U.S. Census LEHD**
+- LODES downloadable releases.
+- Residence, workplace, and commuting datasets.
+- Relevant geographic crosswalks.
+
+**Federal Communications Commission**
+- Broadband availability datasets and approved download interfaces.
+
+**Energy Information Administration**
+- EIA Open Data API.
+- Appropriate energy-generation and infrastructure datasets.
+
+**Federal Emergency Management Agency**
+- National Risk Index data or appropriate official distribution mechanism.
+
+**USAspending**
+- USAspending API v2.
+- Recipient-level and award-level records.
+- Award identifiers, recipient names, UEIs, and parent entities.
+- Award dates, transaction dates, award types, and obligations.
+
+**HUD**
+- Housing affordability and cost-burden datasets.
+- Relevant public housing datasets.
+- Published development cost references.
+
+**U.S. Department of Energy**
+- Tribal energy projects and reference information.
+- Relevant energy cost or resilience benchmarks.
+
+Also consider credible state-level, regional, and tribally published resources where they provide more relevant detail than national sources.
+
+Do not falsely describe a downloadable CSV, PDF, interactive site, or statistical portal as a REST API.
+
+For every candidate source, determine whether it offers:
+
+- A documented REST API.
+- A bulk CSV or ZIP download.
+- A machine-readable public endpoint.
+- A public dataset without programmable access.
+- Restricted access.
+- No suitable data.
+
+Use official documentation and verified endpoints. Do not invent URLs.
+
+## 9.2 API Feasibility Register
+
+Generate an **API and Data Acquisition Plan** containing:
+
+- Economic question.
+- Missing variable.
+- Source agency.
+- Dataset.
+- Official documentation URL.
+- Verified endpoint or download method.
+- Supported geography.
+- Available years.
+- Release frequency.
+- API key requirements.
+- Access or confidentiality restrictions.
+- Intended transformation.
+- Whether it can be mapped to tribal geography.
+- Known quality issues.
+- Expected analytical benefit.
+- Priority.
+- Implementation status.
+
+Where an appropriate official API or automated download exists, build a small, reproducible acquisition module.
+
+Store new data separately from the original datasets.
+
+Preserve:
+
+- Request parameters.
+- Retrieval date.
+- Source URL.
+- Response status.
+- Raw response or source snapshot.
+- Checksums.
+- Data dictionary.
+- Update instructions.
+
+Do not overwrite `data_model/` during exploratory enrichment.
+
+If internet access or authorization is unavailable, write executable acquisition code and clearly mark it as untested rather than claiming a successful download.
+
+---
+
+# 10. FEDERAL FUNDING VALIDATION
+
+The existing pipeline contains approximately 5,688 federal award search candidates. Treat the count as a historical audit expectation to verify, not as automatically confirmed funding.
+
+These are not validated Cherokee or White Earth receipts.
+
+Investigate:
+
+- Recipient name matching.
+- UEI verification.
+- Parent-recipient relationships.
+- Recipient eligibility and organizational identity.
+- Award identifiers.
+- Duplicate transactions and amendments.
+- Award type.
+- Fiscal year versus search-window dates.
+- Negative obligations.
+- Loans and subsidy-cost fields.
+- Award amounts versus actual disbursements.
+- Whether recipients are actually tribal governments, affiliated organizations, or unrelated entities.
+
+Do not sum unrelated funding fields.
+
+Do not present candidate awards as tribal funding until entity attribution and the relevant financial meaning have been verified.
+
+Develop an evidence-based recipient-resolution workflow.
+
+If full validation is impossible, preserve a clearly labeled exploratory funding view and document the unresolved cases.
+
+Do not use provisional funding amounts to calculate investment budgets or confirmed economic impact.
+
+---
+
+# 11. QUALITATIVE RESEARCH AND COMMUNITY PARTICIPATION
+
+The dashboard must integrate quantitative evidence and qualitative interpretation.
+
+However, an external research tool cannot substitute for community participation or tribal decision-making.
+
+Create a qualitative evidence framework capable of incorporating:
+
+- Publicly documented tribal strategic priorities.
+- Official tribal economic-development plans.
+- Official energy plans.
+- Published community needs assessments.
+- Existing CEDS documentation.
+- Sponsor feedback.
+- Authorized stakeholder interviews.
+- Community survey results, when available.
+- Documented implementation concerns.
+- Cultural, institutional, and sovereignty-related considerations.
+
+Classify each qualitative statement by source, date, authority, evidence level, and validation status.
+
+Do not fabricate interviews, consultation, tribal approval, community consensus, or stakeholder quotes.
+
+Create a **Community Validation Register** with unresolved questions, potential stakeholder categories, evidence requirements, consultation status, and approval status.
+
+Where no authorized feedback exists, use labels such as:
+
+- Proposed for Community Review.
+- Sponsor Validation Pending.
+- Tribal Priority Not Confirmed.
+- Preliminary Research Interpretation.
+
+Respect tribal data sovereignty and avoid publishing sensitive or restricted information without authorization.
+
+The framework must support future participation without pretending that consultation has already occurred.
+
+---
+
+# 12. EXCEL-FIRST DASHBOARD DESIGN
+
+The immediate deliverable must be a visually clear, interactive, understandable, and analytically substantive Excel product.
+
+**Do not create a Streamlit dashboard at this stage.**
+
+Use the existing Python analytical pipeline as the computational foundation.
+
+Build two differentiated Excel workbooks unless the audit demonstrates that another structure would clearly be better:
+
+`Cherokee_Economic_Intelligence.xlsx`
+
+`White_Earth_Development_Intelligence.xlsx`
+
+A shared analytical dataset and reusable calculation layer should supply both workbooks.
+
+Do not duplicate or hardcode business logic separately in every sheet.
+
+## 12.1 Design for nontechnical audiences
+
+Imagine the audience includes:
+
+- Tribal economic-development professionals.
+- Community planners.
+- Public administrators.
+- Sponsor representatives.
+- Students and researchers.
+- People without training in statistics or economics.
+
+The interface should be comprehensible without reading Python code or technical documentation.
+
+Every important visualization must answer:
+
+1. What are we looking at?
+2. Why does it matter?
+3. What does the evidence show?
+4. What cannot be concluded from it?
+5. How does it relate to a CEDS objective?
+6. What decision or next investigation could follow?
+
+Avoid long tables filled with unexplained codes.
+
+Translate technical results into concise plain-English explanations.
+
+Show source, year, geography, and evidence-quality status close to each relevant chart.
+
+## 12.2 Dashboard information architecture
+
+Consider the following structure, adapting it according to the actual audit findings:
+
+**Executive Overview**
+- Main economic findings.
+- Current context.
+- Key trends.
+- Evidence limitations.
+- Candidate CEDS development questions.
+
+**CEDS Goals and Progress**
+- Candidate strategic objectives.
+- Relevant indicators.
+- Available baselines.
+- Changes over time.
+- Progress against approved targets only where such targets exist.
+
+**Economic Background**
+- Income.
+- Poverty.
+- Employment.
+- Education.
+- Demographics.
+- Economic resilience.
+
+**Industry and Business Dynamics**
+- Establishment growth.
+- Employment change.
+- Industry shares.
+- Specialization indicators when valid.
+- Structural economic change.
+
+**Workforce and Labor Markets**
+- Labor-market conditions.
+- Commuting context.
+- Job concentrations.
+- Workforce constraints.
+
+**Infrastructure and Resilience**
+- Broadband.
+- Transportation.
+- Environmental exposure.
+- Energy-related context.
+- Infrastructure data limitations.
+
+**Nation-Specific Economic Analysis**
+- Cherokee industry and energy analysis.
+- White Earth housing, workforce, and development analysis.
+
+**Scenario Analysis**
+- Transparent editable assumptions.
+- Sensitivity analysis.
+- Break-even calculations.
+- Comparison conditions.
+- Interpretation and limitations.
+
+**Evidence-Based SWOT**
+- Candidate SWOT findings.
+- Linked supporting data.
+- Confidence and validation status.
+
+**Strategic Direction and Action Register**
+- Candidate actions.
+- Evidence requirements.
+- Implementation dependencies.
+- Risk and approval status.
+
+**Evaluation and KPI Framework**
+- Indicator definitions.
+- Available baselines.
+- Changes over time.
+- Update frequency.
+- Targets, when approved.
+
+**Data Sources and Methodology**
+- Provenance.
+- Definitions.
+- Missing data.
+- Quality flags.
+- Calculation explanations.
+
+The final structure should be driven by the data and user needs, not by the number of sections listed above.
+
+---
+
+# 13. VISUALIZATION REQUIREMENTS
+
+Go beyond statistical summary tables.
+
+Select visualizations according to the analytical question.
+
+Evaluate the suitability of:
+
+- Time-series line charts.
+- Indexed growth charts.
+- Small-multiple comparisons.
+- Sector composition charts.
+- Diverging bar charts.
+- Slope charts.
+- Scatterplots.
+- Distribution charts.
+- Heatmaps.
+- Correlation plots when statistically appropriate.
+- Waterfall charts for decompositions.
+- Change-in-share charts.
+- Sensitivity matrices.
+- Break-even curves.
+- Tornado diagrams.
+- Scenario comparison charts.
+- SWOT evidence matrices.
+- KPI progress charts.
+- Geographic charts when valid boundaries are available.
+- Industry specialization quadrants.
+- Conditional cost-effectiveness charts.
+
+Do not add charts simply for decoration.
+
+Prefer a small number of high-value visualizations over many repetitive ones.
+
+For each chart, specify:
+
+- Economic question.
+- Dataset.
+- Formula or transformation.
+- Chart type and justification.
+- Geographic scope.
+- Years and units.
+- Main finding.
+- Important limitation.
+- CEDS relevance.
+
+Avoid misleading axes, inappropriate dual-axis graphics, unlabeled denominators, and unsupported rankings.
+
+Include intuitive titles, readable scales, accessible colors, clear legends, annotations, and explanatory captions.
+
+Ensure the visualizations work in Microsoft Excel for Mac without relying on Windows-only VBA or advanced features unavailable on the target platform.
+
+Where Excel cannot support a capability reliably, use Python to generate validated supporting tables or graphics and explain the tradeoff.
+
+---
+
+# 14. INTERACTIVITY AND USER EXPLORATION
+
+The Excel dashboard should allow meaningful exploration, not merely display static screenshots.
+
+Where technically appropriate, provide:
+
+- Nation-specific navigation.
+- Indicator selection.
+- Year selection.
+- Industry selection.
+- Geographic filters.
+- Scenario selection.
+- Editable financial assumptions.
+- Sensitivity tables.
+- Source details.
+- Explanatory notes.
+- Decision-context summaries.
+
+Do not make the workbook dependent on an internet connection for ordinary viewing.
+
+Provide a clear workflow for updating it from Python-generated analytical datasets.
+
+Distinguish editable assumptions from protected or sourced observations through formatting and explanatory labels.
+
+Do not silently recalculate or alter historical observations when a scenario parameter changes.
+
+---
+
+# 15. CHEROKEE AND WHITE EARTH MUST REMAIN DIFFERENT PRODUCTS
+
+Do not create identical dashboards with different titles.
+
+## Cherokee Nation
+
+Focus on the most defensible combination of:
+
+- Regional economic structure.
+- Industry dynamics.
+- Workforce and business activity.
+- Infrastructure readiness.
+- Energy resilience.
+- Public BESS reference modeling.
+- Candidate industry and investment questions.
+
+Do not equate regional industry growth with tribally owned business growth.
+
+Do not claim that any BESS investment is feasible without appropriate evidence.
+
+## White Earth Nation
+
+Focus on:
+
+- Socioeconomic conditions.
+- Housing adequacy and affordability.
+- Employment and workforce access.
+- Development barriers.
+- Infrastructure requirements.
+- Housing intervention comparisons.
+- Public regulatory cost references.
+- Implementation dependencies.
+
+Do not equate ACS vacant housing with available housing.
+
+Do not equate land-cover classifications with legal ownership or developable land.
+
+Each workbook should reflect its own decision questions and data limitations.
+
+---
+
+# 16. EVIDENCE-TO-DECISION WORKFLOW
+
+The most important functionality is not the chart itself.
+
+The dashboard must demonstrate at least one complete research workflow per Nation:
+
+**Observed Data → Economic Finding → Interpretation → Identified Constraint or Opportunity → Alternative Interventions → Quantitative Evaluation → Proposed CEDS Action → Candidate KPI → Validation Requirements**
+
+For Cherokee, determine whether the existing evidence supports an industry-development case, an energy-resilience case, or another case more strongly.
+
+For White Earth, determine whether housing, workforce access, infrastructure, or another development problem has the strongest documented basis.
+
+Do not automatically choose the existing BESS and housing pilots if the audit identifies more useful or defensible cases.
+
+If the selected cases remain BESS and housing, explain why.
+
+The completed examples must include:
+
+- Source evidence.
+- Calculation.
+- Economic interpretation.
+- Scenario assumptions.
+- Alternative options.
+- Uncertainty.
+- Action relevance.
+- Verification and approval needs.
+
+The objective is a transparent decision-support demonstration, not an unsupported recommendation.
+
+---
+
+# 17. PRODUCT ARCHITECTURE AND FUTURE PORTABILITY
+
+Preserve Python as the main data-processing and analytical environment.
+
+Use an architecture where the visualization layer is separate from the data and model layers.
+
+Recommended conceptual flow:
+
+`Official Sources / APIs`
+
+↓
+
+`Raw, Versioned Data`
+
+↓
+
+`Validated and Harmonized Data`
+
+↓
+
+`Economic Indicators and Models`
+
+↓
+
+`Evidence and CEDS Decision Tables`
+
+↓
+
+`Canonical Analytical Outputs`
+
+↓
+
+`Excel Dashboards`
+
+The same canonical outputs should eventually be reusable in Streamlit, Power BI, Tableau, web applications, and automated reports.
+
+Do not implement those additional interfaces now.
+
+Avoid Excel-only calculations that cannot be reproduced or tested outside Excel.
+
+Any calculations performed in Excel must have documented formulas and corresponding independent validation tests.
+
+---
+
+# 18. REQUIRED DELIVERABLES
+
+Complete work in the following order.
+
+## Deliverable A — Independent Audit Report
+
+Provide:
+
+- Architecture inventory.
+- Data provenance findings.
+- Computational accuracy findings.
+- Reproducibility findings.
+- Source-quality assessment.
+- Methodological limitations.
+- Sponsor requirement matrix.
+- CEDS compliance gap matrix.
+- Comparison with external dashboard references.
+- Critical deficiencies.
+- Prioritized corrective actions.
+
+Use evidence and file references for every material conclusion.
+
+## Deliverable B — Data and API Gap Assessment
+
+Provide:
+
+- Missing-data register.
+- Economic questions blocked by each gap.
+- Official candidate sources.
+- Verified APIs and download methods.
+- Expected geographic relevance.
+- Feasibility and access restrictions.
+- Priority recommendations.
+- Acquisition scripts for approved, accessible public sources.
+- Documentation of data that cannot be obtained responsibly.
+
+## Deliverable C — Improved Economic Analytics
+
+Produce revised or additional calculations only when warranted by the audit.
+
+Include:
+
+- Mathematical definitions.
+- Source fields.
+- Units and denominators.
+- Geography.
+- Statistical quality checks.
+- Independent validation.
+- Interpretation.
+- Clear limits on conclusions.
+
+## Deliverable D — Excel Decision-Support Products
+
+Deliver:
+
+- Cherokee Excel dashboard.
+- White Earth Excel dashboard.
+- Graphs and visual analysis.
+- Economic interpretation.
+- Quantitative scenario tools.
+- Qualitative and SWOT registers.
+- Candidate CEDS actions.
+- Evaluation framework.
+- Source and assumptions documentation.
+
+## Deliverable E — Economic Findings and CEDS Briefs
+
+Produce one evidence-based English analytical brief for each Nation.
+
+Each brief should answer:
+
+- What economic conditions were observed?
+- What are the most important defensible findings?
+- Why do they matter?
+- What possible interventions deserve investigation?
+- What quantitative evidence supports them?
+- What remains unknown?
+- What would community validation need to establish?
+- How could the findings inform CEDS planning?
+
+## Deliverable F — Technical Reproducibility Package
+
+Include:
+
+- Updated scripts.
+- Required datasets or documented dataset access.
+- Data dictionary.
+- Source register.
+- Requirements and dependencies.
+- Build instructions.
+- Automated tests.
+- Formula verification.
+- Validation logs.
+- Output manifest.
+- Clear update procedures.
+
+The delivered Excel workbooks must be reproducible from the analytical outputs.
+
+---
+
+# 19. ACCEPTANCE CRITERIA
+
+Do not call the work complete until the following checks have been performed.
+
+**Data integrity**
+- Every major displayed number has a traceable origin.
+- No suppressed value is silently treated as an observed zero.
+- Geographic inconsistencies are flagged.
+- Manual assumptions are disclosed.
+- Source years and units are correct.
+
+**Quantitative analysis**
+- Important calculations have independent tests.
+- Methods are appropriate for the available data.
+- Uncertainty is communicated where relevant.
+- No unsupported causal interpretation is presented.
+- Scenario calculations are distinguishable from observations.
+
+**CEDS relevance**
+- Economic background is evidence-based.
+- SWOT findings are clearly classified as proposed or validated.
+- Actions link to actual supporting evidence.
+- KPIs have defined measurement methods.
+- Community participation requirements remain explicit.
+
+**Visualization**
+- Nontechnical readers can understand the key messages.
+- Charts answer meaningful economic questions.
+- Explanations accompany important results.
+- Comparisons use appropriate populations and time periods.
+- The dashboard is navigable and readable in Excel.
+
+**Reproducibility**
+- Workbooks open correctly.
+- Formulas calculate correctly.
+- No unexplained spreadsheet errors remain.
+- Data refresh procedures are documented.
+- Python outputs match the delivered dashboard.
+- No modification of original inputs occurs without explicit authorization.
+
+**Governance and ethics**
+- No invented tribal priorities or approvals.
+- No unverified funding totals presented as confirmed receipts.
+- No inferred property ownership without documentation.
+- No project impact asserted without supporting evidence.
+- Tribal data governance and permissions are respected.
+
+If a criterion cannot be verified, report it explicitly as unresolved.
+
+---
+
+# 20. IMPLEMENTATION PRIORITIZATION
+
+Not all improvements deserve equal effort.
+
+After the audit, create a prioritized implementation roadmap.
+
+For each proposed improvement, report:
+
+- Problem identified.
+- Evidence of the problem.
+- Expected value for the Capstone.
+- Expected value for Cherokee or White Earth.
+- Data availability.
+- Methodological feasibility.
+- Implementation effort.
+- Dependencies.
+- Risk of misleading results.
+- Acceptance criteria.
+- Recommendation: implement now, defer, or reject.
+
+Prioritize improvements that materially enhance economic accuracy, interpretability, CEDS alignment, or decision usefulness.
+
+Do not automatically prioritize technically complex features.
+
+Do not generate artificial investment rankings or numerical recommendation scores unsupported by real evidence.
+
+---
+
+# 21. EXECUTION INSTRUCTIONS
+
+Follow this sequence.
+
+**Phase 1 — Audit**
+
+Inspect the complete archive, run appropriate existing verification tools, identify actual capabilities and deficiencies, and produce the audit report.
+
+**Phase 2 — Research and Design**
+
+Compare the findings against official sponsor requirements and CEDS guidance, examine external dashboard examples, identify improvements supported by current evidence, and research high-value data gaps.
+
+**Phase 3 — Implement**
+
+Implement the highest-priority validated analytical improvements, create any justified public-data acquisition modules, and develop the Excel-based products.
+
+**Phase 4 — Verify**
+
+Independently verify calculations, data provenance, Excel formulas, dashboard results, economic interpretations, and reproducibility.
+
+**Phase 5 — Handoff**
+
+Deliver the workbooks, code, datasets, methodological notes, findings, acceptance-test results, unresolved issues, and clear instructions for an independent reviewer.
+
+Do not claim that work was completed unless it was actually executed and inspected.
+
+If a phase cannot be completed because data, permissions, or tools are unavailable, state the blocker and provide the best supported partial result.
+
+Preserve existing validated work rather than replacing it unnecessarily.
+
+---
+
+# 22. REQUIRED FIRST RESPONSE
+
+Before starting dashboard development, provide the following:
+
+1. **Independent Audit Summary:** What actually exists and what is verified?
+2. **Data Provenance Assessment:** What comes from `data_model/`, what is calculated, and what was incorporated externally or manually?
+3. **Sponsor and CEDS Alignment:** What requirements are met, partially met, or unmet?
+4. **Quantitative Feasibility Assessment:** What analyses can genuinely be supported by existing data?
+5. **Data and API Gap Analysis:** What important questions remain unanswered, and which official sources might help?
+6. **External Dashboard Comparison:** Which useful features from West Central Vermont or other examples are appropriate for this project?
+7. **Excel Dashboard Redesign Proposal:** Which pages, graphics, analyses, scenarios, and explanations should be developed, and why?
+8. **Prioritized Implementation Plan:** What should be corrected or built first, with measurable acceptance criteria?
+
+**Do not begin by producing a new dashboard or a collection of attractive charts. Begin by determining what the data can support, what users need to understand, and which decisions the analysis can responsibly inform.**
+
+---
+
+# FINAL PRINCIPLE
+
+The project's success should not be measured by the number of datasets, scripts, charts, or dashboard pages produced.
+
+It should be measured by whether the system:
+
+- Communicates economic conditions accurately.
+- Generates defensible quantitative findings.
+- Integrates documented qualitative context.
+- Makes uncertainty visible.
+- Connects evidence to practical development decisions.
+- Supports the four major CEDS elements.
+- Allows community priorities to be incorporated through an appropriate validation process.
+- Can be maintained, updated, reproduced, and independently audited.
+- Is genuinely useful to nontechnical decision-makers.
+
+**Build a credible economic intelligence and decision-support system, not merely a visually attractive statistical dashboard.**

@@ -1,0 +1,10 @@
+Stage 6A Part 1 completed: /workspace/scratch/94163a005707/audit_rebuild/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/shared
+{
+  "outputs": {
+    "regional_year_rows": 16,
+    "qcew_sector_year_rows": 307,
+    "cbp_sector_year_rows": 221
+  },
+  "suppressed_qcew": 731,
+  "complete_qcew_sector_year": 63
+}

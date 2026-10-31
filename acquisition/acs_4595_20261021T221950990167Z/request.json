@@ -1,0 +1,14 @@
+{
+  "source": "acs",
+  "retrieved_utc": "20261021T221950990167Z",
+  "year": 2024,
+  "area": "4595",
+  "incorporated_in_analysis": false,
+  "status": "NOT_EXECUTED_KEY_REQUIRED",
+  "documentation": "https://api.census.gov/data/2024/acs/acs5/examples.html",
+  "url": "https://api.census.gov/data/2024/acs/acs5",
+  "parameters": {
+    "get": "NAME,B25004_001E,B25004_001M,B25004_006E,B25004_006M,B25070_001E,B25070_011E",
+    "for": "american indian area/alaska native area/hawaiian home land:4595"
+  }
+}

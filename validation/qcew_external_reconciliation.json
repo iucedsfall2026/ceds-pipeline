@@ -1,0 +1,242 @@
+[
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "10",
+    "ownership": "0",
+    "staged": 4394.0,
+    "downloaded": 4394.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "23",
+    "ownership": "5",
+    "staged": 91.0,
+    "downloaded": 91.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "31-33",
+    "ownership": "5",
+    "staged": 1167.0,
+    "downloaded": 1167.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "44-45",
+    "ownership": "5",
+    "staged": 592.0,
+    "downloaded": 592.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "48-49",
+    "ownership": "5",
+    "staged": 95.0,
+    "downloaded": 95.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "51",
+    "ownership": "5",
+    "staged": 12.0,
+    "downloaded": 12.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "52",
+    "ownership": "5",
+    "staged": 134.0,
+    "downloaded": 134.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "53",
+    "ownership": "5",
+    "staged": 10.0,
+    "downloaded": 10.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "72",
+    "ownership": "5",
+    "staged": 290.0,
+    "downloaded": 290.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "40001",
+    "year": 2024,
+    "naics": "81",
+    "ownership": "5",
+    "staged": 95.0,
+    "downloaded": 95.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "10",
+    "ownership": "0",
+    "staged": 15120.0,
+    "downloaded": 15120.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "23",
+    "ownership": "5",
+    "staged": 822.0,
+    "downloaded": 822.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "31-33",
+    "ownership": "5",
+    "staged": 2428.0,
+    "downloaded": 2428.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "44-45",
+    "ownership": "5",
+    "staged": 1887.0,
+    "downloaded": 1887.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "48-49",
+    "ownership": "5",
+    "staged": 498.0,
+    "downloaded": 498.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "51",
+    "ownership": "5",
+    "staged": 83.0,
+    "downloaded": 83.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "52",
+    "ownership": "5",
+    "staged": 280.0,
+    "downloaded": 280.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "53",
+    "ownership": "5",
+    "staged": 50.0,
+    "downloaded": 50.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "54",
+    "ownership": "5",
+    "staged": 391.0,
+    "downloaded": 391.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "61",
+    "ownership": "5",
+    "staged": 103.0,
+    "downloaded": 103.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "62",
+    "ownership": "5",
+    "staged": 2122.0,
+    "downloaded": 2122.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "71",
+    "ownership": "5",
+    "staged": 326.0,
+    "downloaded": 326.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "72",
+    "ownership": "5",
+    "staged": 1471.0,
+    "downloaded": 1471.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  },
+  {
+    "county": "27005",
+    "year": 2024,
+    "naics": "81",
+    "ownership": "5",
+    "staged": 450.0,
+    "downloaded": 450.0,
+    "difference": 0.0,
+    "status": "MATCH"
+  }
+]

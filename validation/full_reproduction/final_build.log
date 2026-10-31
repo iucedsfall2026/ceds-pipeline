@@ -1,0 +1,598 @@
+{
+  "acs_indicators": 168,
+  "provenance_rows": 369,
+  "candidate_awards": 5688,
+  "distinct_nation_awards": 5688,
+  "funding_conflicts": 0
+}
+Governance registers rebuilt; no approved targets or owners invented.
+Research, source, acceptance and qualitative registers written.
+{
+  "Cherokee": {
+    "start": 2520.0,
+    "end": 2747.0,
+    "net": 227.0,
+    "tulsa_change": 135.0,
+    "tulsa_share": 0.5947136563876652,
+    "non_tulsa_change": 92.0,
+    "growing_counties": 10,
+    "declining_counties": 4,
+    "threshold": 0.1497946247010065,
+    "premium": 0.2,
+    "incremental_threshold": 0.0299589249402013
+  },
+  "White Earth": {
+    "vacant": 1679.0,
+    "seasonal": 1315.0,
+    "nonseasonal": 364.0,
+    "nonseasonal_moe": 39.4715087119811,
+    "renter_burden_count": 267.0,
+    "not_computed": 109.0,
+    "computable_renters": 812.0,
+    "rehab_switch_capital": 137722.18519171016,
+    "rehab_capital_gap": 12277.81480828984,
+    "annual_cost_gap": 1158.93886148835
+  }
+}
+{
+  "tulsa": {
+    "area": "Tulsa",
+    "start": 1458.0,
+    "end": 1593.0,
+    "change": 135.0,
+    "growth": 0.09259259259259256,
+    "start_share": 0.5785714285714286,
+    "net_change_share": 0.5947136563876652,
+    "evidence_class": "Derived from data_model CBP observations",
+    "limitation": "Establishments, not jobs, tribal ownership or BESS demand"
+  },
+  "rest": {
+    "area": "Other 13 counties",
+    "start": 1062.0,
+    "end": 1154.0,
+    "change": 92.0,
+    "growth": 0.08662900188323919,
+    "start_share": 0.42142857142857143,
+    "net_change_share": 0.4052863436123348,
+    "evidence_class": "Derived from data_model CBP observations",
+    "limitation": "Establishments, not jobs, tribal ownership or BESS demand"
+  },
+  "construction_concordance_rows": 31,
+  "construction_boundary_preserved": true,
+  "scope": "Sector 23 boundary only. Does not validate other sectors, county boundaries, firm reclassification or ownership.",
+  "source_url": "https://www.census.gov/naics/concordances/2022_to_2017_NAICS.xlsx",
+  "source_sha256": "76ed2d5bc8cd3443dc86f0c3225b83e6d187f3fc47d4c5696c911a3234f1716f",
+  "source_class": "External official bulk XLSX, not REST API or data_model",
+  "retrieved": "2026-10-21"
+}
+Inspect result written to file: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/workbooks/Cherokee_Economic_Intelligence.xlsx.inspect.ndjson
+Cherokee exported and rendered
+Inspect result written to file: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/workbooks/White_Earth_Development_Intelligence.xlsx.inspect.ndjson
+White Earth exported and rendered
+{
+  "tests": [
+    {
+      "test": "Unique indicator keys",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Two nations, seven releases, twelve indicators",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee seasonal denominator",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee renter burden computable universe",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee independent poverty MOE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth seasonal denominator",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth renter burden computable universe",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth independent poverty MOE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Finite values and nonnegative MOEs",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 44-45 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 52 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 53 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 44-45 QCEW_PRIVATE",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 23 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 31-33 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 44-45 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 48-49 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 51 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 52 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 53 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 54 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 56 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 62 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 72 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR Cherokee 81 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 23 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 42 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 44-45 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 48-49 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 52 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 54 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 62 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 72 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "CAGR White Earth 81 CBP",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence eleven sheets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence native charts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence no macros or external links",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence no stored formula errors",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence native sensitivity table",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence interactive validation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence independent Python discounted cash-flow sum",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence eleven sheets",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence native charts",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence no macros or external links",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence no stored formula errors",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "White_Earth_Development_Intelligence native sensitivity table",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence interactive validation",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White_Earth_Development_Intelligence independent Python discounted cash-flow sum",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Fourteen engine recalculation tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Canonical outputs deterministic on rebuild",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Original archive unchanged",
+      "status": "PASS",
+      "detail": "37670b8b2c843fd61818ac95c1f2e87223fc44c93c37bd2b0f909b458f19e537"
+    }
+  ],
+  "passed": 51,
+  "failed": 0,
+  "not_tested": [
+    "Desktop Microsoft Excel for Mac open/recalculation and rendering",
+    "Full agency re-download",
+    "Sponsor acceptance and community approval"
+  ]
+}
+{
+  "passed": 44,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "14 unique source counties 2018",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "14 unique source counties 2023",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Original CBP net change",
+      "status": "PASS",
+      "detail": "227.0 versus 227.0"
+    },
+    {
+      "test": "Original Tulsa contribution",
+      "status": "PASS",
+      "detail": "0.5947136563876652 versus 0.5947136563876652"
+    },
+    {
+      "test": "Nonseasonal independently summed categories",
+      "status": "PASS",
+      "detail": "364.0 versus 364.0"
+    },
+    {
+      "test": "Nonseasonal uncertainty",
+      "status": "PASS",
+      "detail": "39.4715087119811 versus 39.4715087119811"
+    },
+    {
+      "test": "Original renter burden numerator",
+      "status": "PASS",
+      "detail": "267.0 versus 267.0"
+    },
+    {
+      "test": "Original computable denominator",
+      "status": "PASS",
+      "detail": "812.0 versus 812.0"
+    },
+    {
+      "test": "Central/distributed incremental discounted streams",
+      "status": "PASS",
+      "detail": "0.0299589249402013 versus 0.029958924940201324"
+    },
+    {
+      "test": "Housing parity from discounted annual savings",
+      "status": "PASS",
+      "detail": "137722.18519171016 versus 137722.18519171004"
+    },
+    {
+      "test": "Housing capital gap",
+      "status": "PASS",
+      "detail": "12277.81480828984 versus 12277.814808289957"
+    },
+    {
+      "test": "Housing extra annual value",
+      "status": "PASS",
+      "detail": "1158.93886148835 versus 1158.9388614883596"
+    },
+    {
+      "test": "Cherokee exported economic threshold",
+      "status": "PASS",
+      "detail": "0.0299589249402013 versus 0.0299589249402013"
+    },
+    {
+      "test": "Cherokee new case formula stored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee existing ten-sheet cell/formula preservation",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "Cherokee preserved native xl/drawings/charts/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee preserved native xl/tables/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet1 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet2 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet3 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet4 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet5 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet6 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet7 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet8 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet9 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Cherokee sheet10 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth exported economic threshold",
+      "status": "PASS",
+      "detail": "137722.18519171016 versus 137722.18519171016"
+    },
+    {
+      "test": "White Earth new case formula stored",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth existing ten-sheet cell/formula preservation",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "test": "White Earth preserved native xl/drawings/charts/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth preserved native xl/tables/",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet1 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet2 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet3 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet4 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet5 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet6 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet7 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet8 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet9 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "White Earth sheet10 dataValidations",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "New engine case tests",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "test": "Previously validated canonical outputs unchanged",
+      "status": "PASS",
+      "detail": ""
+    }
+  ],
+  "unresolved": [
+    "Excel for Mac native open/recalculate/save/reopen",
+    "Site-specific service equivalence and actual project economics",
+    "Nation priorities and sponsor acceptance"
+  ]
+}
+{
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Tulsa growth independently calculated",
+      "status": "PASS"
+    },
+    {
+      "test": "Other counties growth independently calculated",
+      "status": "PASS"
+    },
+    {
+      "test": "Contribution scale comparison",
+      "status": "PASS"
+    },
+    {
+      "test": "31 construction mappings; unchanged six-digit codes",
+      "status": "PASS"
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence.xlsx changes confined to documented cells",
+      "status": "PASS"
+    },
+    {
+      "test": "White_Earth_Development_Intelligence.xlsx changes confined to documented cells",
+      "status": "PASS"
+    }
+  ]
+}

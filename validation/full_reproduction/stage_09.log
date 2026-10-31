@@ -1,0 +1,14 @@
+Stage 6A Part 4 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/shared
+{
+  "outputs": {
+    "STAGE6A_ECONOMIC_FINDINGS.csv": 17,
+    "STAGE6A_EVIDENCE_REGISTER.csv": 17,
+    "STAGE6A_SECTOR_COMPARISON_ELIGIBILITY.csv": 76,
+    "STAGE6A_SECTOR_ENDPOINT_CHANGES.csv": 25,
+    "STAGE6A_DATA_GAPS_REGISTER.csv": 16,
+    "STAGE6A_FUNDING_EXPLORATORY_HANDOFF.csv": 78,
+    "STAGE6A_NATION_HANDOFF.csv": 2
+  },
+  "evidence_checks": "PASS_ALL_FINDINGS_RECONCILED_AGAINST_SOURCE_ROWS",
+  "funding_status": "FUNDING_PROVISIONAL_NOT_ATTRIBUTED"
+}

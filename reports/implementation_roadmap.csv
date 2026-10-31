@@ -1,0 +1,8 @@
+priority,improvement,economic_value,effort,dependencies,feasibility,status
+P1,Derived uncertainty and housing diagnosis,High interpretability,Moderate,Prepared ACS components,Implemented,Delivered
+P1,Reproducible Excel and financial edge cases,High integrity,Moderate,Canonical tables and artifact-tool,Implemented,Delivered
+P1,Scope and community validation,High decision relevance,Local coordination,Authorized sponsor and Nation process,Requires authorization,Pending
+P1,Mac Excel acceptance,High operational confidence,Low,Desktop Excel for Mac reviewer,Manual test feasible,Pending
+P1,"NAICS, recipient and local service evidence",High appraisal integrity,Substantial,"Official concordance, identity evidence, local access",Partly public; partly restricted,Pending
+P2,Comparator enrichment and real-dollar series,Moderate,Moderate,Compatible definitions and deflator,Public research feasible,Deferred
+P3,Additional interfaces or project impact models,Conditional,Substantial,Validated questions and sufficient evidence,Not presently justified,Not implemented

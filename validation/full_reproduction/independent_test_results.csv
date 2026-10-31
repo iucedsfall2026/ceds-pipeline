@@ -1,0 +1,33 @@
+test,status,detail
+Original release hashes,PASS,250 manifest entries
+Suppressed regional sectors remain blank,PASS,Partial or suppressed groups are not zero-valued observations
+Suppression diagnostics,PASS,731 source rows flagged suppressed; 63 of 307 region-sector-years complete
+Sector endpoints Cherokee QCEW_PRIVATE 44-45,PASS,59229.0 -> 60049.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee QCEW_PRIVATE 52,PASS,18427.0 -> 19180.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee QCEW_PRIVATE 53,PASS,7363.0 -> 7468.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth QCEW_PRIVATE 44-45,PASS,2199.0 -> 2294.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 23,PASS,2520.0 -> 2747.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 31-33,PASS,1315.0 -> 1226.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 44-45,PASS,3839.0 -> 3957.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 48-49,PASS,689.0 -> 755.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 51,PASS,534.0 -> 501.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 52,PASS,2079.0 -> 1997.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 53,PASS,1380.0 -> 1529.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 54,PASS,3120.0 -> 3286.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 56,PASS,1499.0 -> 1593.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 62,PASS,3299.0 -> 3607.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 72,PASS,2633.0 -> 2800.0; county aggregates only; concordance not independently certified
+Sector endpoints Cherokee CBP 81,PASS,2833.0 -> 3003.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 23,PASS,216.0 -> 233.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 42,PASS,44.0 -> 47.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 44-45,PASS,178.0 -> 185.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 48-49,PASS,72.0 -> 73.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 52,PASS,79.0 -> 75.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 54,PASS,72.0 -> 71.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 62,PASS,117.0 -> 118.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 72,PASS,120.0 -> 113.0; county aggregates only; concordance not independently certified
+Sector endpoints White Earth CBP 81,PASS,149.0 -> 135.0; county aggregates only; concordance not independently certified
+Cherokee vacancy component reconciliation,PASS,Seven categories sum to total vacant units
+White Earth vacancy component reconciliation,PASS,Seven categories sum to total vacant units
+CHEROKEE_BESS_PUBLIC_THRESHOLD.json,PASS,independent discounted-period sum: 14.979462470100657; exported: 14.979462
+WHITE_EARTH_HUD_CEILING_ANNUALIZATION.json,PASS,independent discounted-period sum: 44081.90721390382; exported: 44081.91

@@ -1,0 +1,13 @@
+{
+  "source": "qcew",
+  "retrieved_utc": "20261021T222016316345Z",
+  "year": 2024,
+  "area": "27005",
+  "incorporated_in_analysis": false,
+  "url": "https://data.bls.gov/cew/data/api/2024/a/area/27005.csv",
+  "parameters": {},
+  "http_status": 200,
+  "status": "DOWNLOADED_SCHEMA_CHECKED_NOT_INCORPORATED",
+  "sha256": "c203c99b0411ca92758e0ac9d687632e7077048e246d03146ad37c28ec836fe8",
+  "bytes": 144583
+}

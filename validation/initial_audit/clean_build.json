@@ -1,0 +1,107 @@
+[
+  {
+    "step": 1,
+    "exit_code": 0,
+    "output": "COMPLETED: 136 county-year rows; 4 source checks; funding totals not computed\nOutput: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed\n"
+  },
+  {
+    "step": 2,
+    "exit_code": 0,
+    "output": "\n=======================================================\nCEDS ECONOMIC INTELLIGENCE \u2014 STAGE 2\n=======================================================\nACS: 14 geography-release records\nACS indicators: 210 records\nFCC: 3 geographies\nMissing indicators: 0\nOutput: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage2\nNo files in data_model were modified.\n"
+  },
+  {
+    "step": 3,
+    "exit_code": 0,
+    "output": "\n=======================================================\nCEDS ECONOMIC INTELLIGENCE \u2014 STAGE 3\n=======================================================\nLAUS: 119 county-year records\nLODES: 102 county-year records\nCombined: 102 county-year records\nRegional summaries: 14\nOutput: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage3\nNo files in data_model were modified.\n"
+  },
+  {
+    "step": 4,
+    "exit_code": 0,
+    "output": "\n=======================================================\nCEDS ECONOMIC INTELLIGENCE \u2014 STAGE 4\n=======================================================\nFEMA_COUNTY_RISK_CONTEXT.csv: 17 records\nFEMA_COUNTY_HAZARDS.csv: 306 records\nEIA_COUNTY_FUEL_CAPACITY_YEAR.csv: 135 records\nEIA_PROPOSED_GENERATORS_HISTORY.csv: 21 records\nNLCD_TRIBAL_LAND_COVER_YEAR.csv: 24 records\nTRIBAL_ROAD_CONTEXT_2025.csv: 3 records\nOutput: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage4\nNo files in data_model were modified.\n"
+  },
+  {
+    "step": 5,
+    "exit_code": 0,
+    "output": "\n=======================================================\nCEDS ECONOMIC INTELLIGENCE \u2014 STAGE 5\n=======================================================\nAward candidates (unique): 5688\nEntity name + UEI review pairs: 64\nDistinct recipient UEIs: 50\nComplete search windows: 180\nDownload issues: 0\nFinancial totals: NOT CALCULATED (evidence gate)\nOutput: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage5\nNo files in data_model were modified.\n"
+  },
+  {
+    "step": 6,
+    "exit_code": 0,
+    "output": "Stage 6A Part 1 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/shared\n{\n  \"outputs\": {\n    \"regional_year_rows\": 16,\n    \"qcew_sector_year_rows\": 307,\n    \"cbp_sector_year_rows\": 221\n  },\n  \"suppressed_qcew\": 731,\n  \"complete_qcew_sector_year\": 63\n}\n"
+  },
+  {
+    "step": 7,
+    "exit_code": 0,
+    "output": "Stage 6A Part 2 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/shared\n{\n  \"context_indicators\": 213,\n  \"labor_mobility\": 14,\n  \"findings_candidates\": 8,\n  \"data_gaps\": 6\n}\n"
+  },
+  {
+    "step": 8,
+    "exit_code": 0,
+    "output": "Stage 6A Part 3 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/shared\n{\n  \"outputs\": {\n    \"INFRASTRUCTURE_CONTEXT_STAGE6A_PART3.csv\": 196,\n    \"FUNDING_CANDIDATES_BY_AGENCY_STAGE6A_PART3.csv\": 78,\n    \"FUNDING_CANDIDATES_BY_RECIPIENT_STAGE6A_PART3.csv\": 83,\n    \"ECONOMIC_FINDINGS_CANDIDATES_PART3.csv\": 9,\n    \"DATA_GAPS_STAGE6A_PART3.csv\": 6\n  },\n  \"candidate_awards\": 5688,\n  \"funding_status\": \"ALL_FUNDING_MONETARY_RESULTS_EXPLORATORY_UNVERIFIED\"\n}\n"
+  },
+  {
+    "step": 9,
+    "exit_code": 0,
+    "output": "Stage 6A Part 4 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/shared\n{\n  \"outputs\": {\n    \"STAGE6A_ECONOMIC_FINDINGS.csv\": 17,\n    \"STAGE6A_EVIDENCE_REGISTER.csv\": 17,\n    \"STAGE6A_SECTOR_COMPARISON_ELIGIBILITY.csv\": 76,\n    \"STAGE6A_SECTOR_ENDPOINT_CHANGES.csv\": 25,\n    \"STAGE6A_DATA_GAPS_REGISTER.csv\": 16,\n    \"STAGE6A_FUNDING_EXPLORATORY_HANDOFF.csv\": 78,\n    \"STAGE6A_NATION_HANDOFF.csv\": 2\n  },\n  \"evidence_checks\": \"PASS_ALL_FINDINGS_RECONCILED_AGAINST_SOURCE_ROWS\",\n  \"funding_status\": \"FUNDING_PROVISIONAL_NOT_ATTRIBUTED\"\n}\n"
+  },
+  {
+    "step": 10,
+    "exit_code": 0,
+    "output": "Stage 6A Part 5 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/shared\n{\n  \"outputs\": {\n    \"Cherokee\": \"CHEROKEE_STAGE6A_ECONOMIC_DIAGNOSTIC.md\",\n    \"White Earth\": \"WHITE_EARTH_STAGE6A_ECONOMIC_DIAGNOSTIC.md\"\n  },\n  \"findings_by_nation\": {\n    \"Cherokee\": 8,\n    \"White Earth\": 9\n  },\n  \"sector_endpoint_pairs_by_nation\": {\n    \"Cherokee\": 15,\n    \"White Earth\": 10\n  },\n  \"checks\": \"PASS_EVIDENCE_HASHES_FINDING_IDS_END_POINT_MATH_AND_NATION_HANDOFF\"\n}\n"
+  },
+  {
+    "step": 11,
+    "exit_code": 0,
+    "output": "Stage 6B Cherokee Part 1 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee\n{\n  \"outputs\": {\n    \"CHEROKEE_INDUSTRY_CANDIDATE_SCREEN.csv\": 5,\n    \"CHEROKEE_INFRASTRUCTURE_CONTEXT_SCREEN.csv\": 7,\n    \"CHEROKEE_ENERGY_BESS_DATA_REQUIREMENTS.csv\": 10,\n    \"CHEROKEE_ENERGY_ALTERNATIVES_SCREEN.csv\": 4,\n    \"CHEROKEE_FUNDING_CANDIDATE_CONTEXT.csv\": 48,\n    \"CHEROKEE_DECISION_QUESTIONS.csv\": 6\n  },\n  \"checks\": \"PASS_PART5_SOURCE_HASHES_COUNTS_ENDPOINT_MATH_AND_FUNDING_PROVISIONAL_STATUS\"\n}\n"
+  },
+  {
+    "step": 12,
+    "exit_code": 0,
+    "output": "Stage 6B Cherokee Part 2 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee\n{\n  \"outputs\": {\n    \"CHEROKEE_SECTOR_ECONOMIC_ASSESSMENT.csv\": 5,\n    \"CHEROKEE_FEASIBILITY_GATE_REGISTER.csv\": 9,\n    \"CHEROKEE_STAGE6B_PART2_ASSESSMENT.md\": \"GENERATED\"\n  },\n  \"qcew_valid_windows\": 2,\n  \"checks\": \"PASS_INPUT_HASHES_CBP_ENDPOINTS_AND_SHARES_QCEW_COVERAGE_NO_RANKING\"\n}\n"
+  },
+  {
+    "step": 13,
+    "exit_code": 0,
+    "output": "Stage 6B Cherokee Part 3 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/cherokee\n{\n  \"outputs\": {\n    \"CHEROKEE_PROJECT_READINESS_GATES.csv\": 9,\n    \"CHEROKEE_CONDITIONAL_CASHFLOW_RESULTS.csv\": 9,\n    \"CHEROKEE_ENERGY_EVIDENCE_REQUESTS.csv\": 10\n  },\n  \"conditional_scenarios_calculated\": 0,\n  \"scenario_input_created\": true,\n  \"checks\": \"PASS_SOURCE_PART2_HASHES_GATE_KEYS_NO_INVENTED_PROJECT_VALUES\"\n}\n"
+  },
+  {
+    "step": 14,
+    "exit_code": 0,
+    "output": "Stage 6C White Earth Part 1 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/white_earth\n{\n  \"outputs\": {\n    \"WHITE_EARTH_COMMUNITY_NEEDS_SCREEN.csv\": 6,\n    \"WHITE_EARTH_SECTOR_CONTEXT.csv\": 10,\n    \"WHITE_EARTH_DEVELOPMENT_SEQUENCE_HYPOTHESES.csv\": 3,\n    \"WHITE_EARTH_FUNDING_CANDIDATE_CONTEXT.csv\": 30,\n    \"WHITE_EARTH_DECISION_QUESTIONS.csv\": 6\n  },\n  \"checks\": \"PASS_SOURCE_HASHES_9_FINDINGS_10_SECTOR_PAIRS_NO_RANKINGS_NO_CAUSAL_CLAIMS\"\n}\n"
+  },
+  {
+    "step": 15,
+    "exit_code": 0,
+    "output": "Stage 6C White Earth Part 2 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/white_earth\n{\n  \"outputs\": {\n    \"WHITE_EARTH_DEVELOPMENT_ALTERNATIVES.csv\": 9,\n    \"WHITE_EARTH_FEASIBILITY_GATES.csv\": 9,\n    \"WHITE_EARTH_SEQUENCE_DEPENDENCIES.csv\": 9,\n    \"WHITE_EARTH_CANDIDATE_KPIS.csv\": 9,\n    \"WHITE_EARTH_CONDITIONAL_SCENARIO_RESULTS.csv\": 9\n  },\n  \"conditional_financial_scenarios_calculated\": 0,\n  \"project_input_created\": true,\n  \"checks\": \"PASS_PART1_SHA256_KEYS_NO_PROJECT_VALUES_IMPUTED_NO_RANKING_NO_CAUSAL_CLAIMS\"\n}\n"
+  },
+  {
+    "step": 16,
+    "exit_code": 0,
+    "output": "Stage 6D Part 1 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/ceds\n{\n  \"output_counts\": {\n    \"CEDS_ACTION_CANDIDATES.csv\": 9,\n    \"CEDS_ACTION_EVIDENCE_LINKS.csv\": 29,\n    \"CEDS_CANDIDATE_KPIS.csv\": 15,\n    \"CEDS_VALIDATION_BACKLOG.csv\": 9,\n    \"CEDS_SWOT_EVIDENCE_INPUTS.csv\": 17\n  },\n  \"actions_by_nation\": {\n    \"Cherokee\": 6,\n    \"White Earth\": 3\n  },\n  \"checks\": \"PASS_SOURCE_KEYS_EVIDENCE_IDS_ACTION_GROUPS_KPI_KEYS_NO_APPROVAL_OR_INVENTED_TARGETS\"\n}\n"
+  },
+  {
+    "step": 17,
+    "exit_code": 0,
+    "output": "Stage 6D Part 2 completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage6/ceds\n{\n  \"outputs\": {\n    \"CEDS_STRATEGIC_DIRECTION_PART2.csv\": 9,\n    \"CEDS_EVALUATION_FRAMEWORK_PART2.csv\": 15,\n    \"CEDS_DECISION_READINESS_PART2.csv\": 9\n  },\n  \"strategic_directions_by_nation\": {\n    \"Cherokee\": 6,\n    \"White Earth\": 3\n  },\n  \"candidate_kpis_by_nation\": {\n    \"Cherokee\": 6,\n    \"White Earth\": 9\n  },\n  \"checks\": \"PASS_PART1_HASHES_EVIDENCE_KEYS_ACTION_KPI_KEYS_PENDING_APPROVAL_NO_FABRICATED_TARGETS\"\n}\n"
+  },
+  {
+    "step": 18,
+    "exit_code": 0,
+    "output": "Stage 7 pilot validation completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage7/pilot_validation\n{\n  \"outputs\": {\n    \"PILOT_EVIDENCE_TRACE.csv\": 11,\n    \"PILOT_REQUEST_GATES.csv\": 19,\n    \"PILOT_READINESS.csv\": 2,\n    \"pilot_dossiers\": 2\n  },\n  \"readiness\": {\n    \"CH_ENERGY\": \"0/7 P0 documented\",\n    \"WE_HOUSING\": \"0/7 P0 documented\"\n  },\n  \"request_input_created\": true,\n  \"checks\": \"PASS_ACTION_LINKS_EVIDENCE_SHA256_ACS_VALUES_ALTERNATIVES_GATE_KEYS_NO_APPROVAL\"\n}\n"
+  },
+  {
+    "step": 19,
+    "exit_code": 0,
+    "output": "Stage 7 public scenario foundation completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios\n{\n  \"outputs\": {\n    \"public_reference_sources\": 3,\n    \"scenario_inputs\": 7,\n    \"scenario_results\": 7,\n    \"generic_break_even_sensitivity\": 18\n  },\n  \"assumptions_input_created\": true,\n  \"conditional_financial_scenarios_calculated\": 0,\n  \"checks\": \"PASS_STAGE6_ACTION_KEYS_PILOT_TRACE_INPUT_IDS_SOURCE_PROVENANCE_NO_AUTO_DEFAULTS_NO_PROJECT_APPROVAL\"\n}\n"
+  },
+  {
+    "step": 20,
+    "exit_code": 0,
+    "output": "Stage 7 Cherokee BESS public calibration completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios/cherokee_bess_calibration\n{\n  \"outputs\": {\n    \"benchmarks\": 7,\n    \"normalized_break_even_cases\": 9,\n    \"duration_illustrations\": 4,\n    \"conditional_cases\": 1\n  },\n  \"case_template_created\": true,\n  \"financial_cases_calculated\": 0,\n  \"checks\": \"PASS_STAGE6_HASH_ALTERNATIVE_KEYS_SOURCE_2025_PROVENANCE_NO_INSTALLED_PRICE_IMPORTED\"\n}\n"
+  },
+  {
+    "step": 21,
+    "exit_code": 0,
+    "output": "Stage 7 White Earth public housing calibration completed: /workspace/scratch/94163a005707/audit_clean/CEDS_Economic_Intelligence_Starter/processed/stage7/public_scenarios/white_earth_housing_calibration\n{\n  \"outputs\": {\n    \"hud_tdc_limits\": 5,\n    \"public_ceiling_annualization\": 45,\n    \"alternative_methods\": 3,\n    \"housing_case_inputs\": 3,\n    \"conditional_results\": 3,\n    \"comparability_pairs\": 3\n  },\n  \"input_template_created\": true,\n  \"conditional_cost_cases_calculated\": 0,\n  \"comparison_pairs_qualified\": 0,\n  \"checks\": \"PASS_STAGE6_ALTERNATIVE_KEYS_ACS_FINDING_HUD_WHITE_EARTH_2025_CEILINGS_NO_UNSOURCED_PROJECT_COSTS_NO_RANKING\"\n}\n"
+  }
+]

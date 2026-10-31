@@ -1,0 +1,15 @@
+STAGE 7 INPUTS VALIDATED — READ-ONLY {
+  "actions": 9,
+  "evidence_links": 29,
+  "kpis": 15,
+  "strategies": 9,
+  "readiness": 9,
+  "real_financial_scenarios": 0,
+  "ATB_public_benchmarks": 7,
+  "ATB_break_even_cases": 9,
+  "HUD_regulatory_ceilings": 5,
+  "HUD_annualization_cases": 45,
+  "public_case_cost_inputs": 0
+}
+Checks: SHA256_STAGE6D, ACTION_KEYS, NATION_COUNTS, KPI_PENDING, NPV_UNIT_TEST, REVIEW_DRAFT_UNIT_TEST, COMPARABILITY_GATE_AND_CASE_EXPORT_TESTS
+Status: no investment approvals, no real project financial scenarios

@@ -1,0 +1,16 @@
+Stage 6A Part 5 completed: /tmp/ceds_clean_release_lklt7c4u/CEDS_v1.0.0/source_snapshot/extracted/CEDS_Independent_Review/Main_Model_CEDS/CEDS_Economic_Intelligence_Starter/processed/stage6/shared
+{
+  "outputs": {
+    "Cherokee": "CHEROKEE_STAGE6A_ECONOMIC_DIAGNOSTIC.md",
+    "White Earth": "WHITE_EARTH_STAGE6A_ECONOMIC_DIAGNOSTIC.md"
+  },
+  "findings_by_nation": {
+    "Cherokee": 8,
+    "White Earth": 9
+  },
+  "sector_endpoint_pairs_by_nation": {
+    "Cherokee": 15,
+    "White Earth": 10
+  },
+  "checks": "PASS_EVIDENCE_HASHES_FINDING_IDS_END_POINT_MATH_AND_NATION_HANDOFF"
+}

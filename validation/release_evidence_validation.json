@@ -1,0 +1,30 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    {
+      "test": "Tulsa growth independently calculated",
+      "status": "PASS"
+    },
+    {
+      "test": "Other counties growth independently calculated",
+      "status": "PASS"
+    },
+    {
+      "test": "Contribution scale comparison",
+      "status": "PASS"
+    },
+    {
+      "test": "31 construction mappings; unchanged six-digit codes",
+      "status": "PASS"
+    },
+    {
+      "test": "White_Earth_Development_Intelligence.xlsx changes confined to documented cells",
+      "status": "PASS"
+    },
+    {
+      "test": "Cherokee_Economic_Intelligence.xlsx changes confined to documented cells",
+      "status": "PASS"
+    }
+  ]
+}

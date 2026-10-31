@@ -1,0 +1,26 @@
+source_id,agency,url,access_date,status
+ACS,Census,https://www.census.gov/data/developers/data-sets/acs-5year/2024.html,2026-10-21,"Executable ACS module; no key supplied, request not executed"
+CBP,Census,https://api.census.gov/data/2023/cbp.html,2026-10-21,Staged data reproduced; live refresh not executed
+Economic Census,Census,https://www.census.gov/programs-surveys/economic-census/data.html,2026-10-21,Candidate only; no invented endpoint
+TIGER/Line,Census,https://www.census.gov/geographies/mapping-files/2025/geo/tiger-line-file.html,2026-10-21,Documentation checked; no new spatial overlay
+QCEW,BLS,https://www.bls.gov/cew/additional-resources/open-data/csv-data-slices.htm,2026-10-21,"2024 Oklahoma, Adair and Becker downloaded; 24 county observations matched"
+LAUS,BLS,https://www.bls.gov/developers/api_signature_v2.htm,2026-10-21,Prepared series reproduced; live API not executed
+LODES,Census LEHD,https://lehd.ces.census.gov/data/,2026-10-21,Prepared context only; interstate completeness pending
+Broadband availability,FCC,https://help.bdc.fcc.gov/hc/en-us/articles/6789299021723-Key-Reference-Documents,2026-10-21,Documentation checked; no restricted Fabric acquired
+Energy infrastructure,EIA,https://www.eia.gov/opendata/documentation.php,2026-10-21,Candidate enrichment; no key or live request
+National Risk Index,FEMA,https://www.fema.gov/about/openfema/data-sets/national-risk-index-data,2026-10-21,Prepared context retained; no new download
+Awards and recipients,USAspending,https://api.usaspending.gov/docs/,2026-10-21,5688 staged candidates reviewed structurally; affiliation unresolved
+CHAS,HUD,https://www.huduser.gov/portal/dataset/chas-api.html,2026-10-21,"Documentation verified; token absent, not executed"
+TDC,HUD,https://www.hud.gov/sites/dfiles/PIH/documents/2025_Total_Development_Costs.pdf,2026-10-21,Five values independently corroborated; download module available
+Tribal energy projects,DOE,https://www.energy.gov/indianenergy/tribal-energy-projects-database,2026-10-21,Documentation reviewed; no outcome synthesis or transfer estimate
+Storage reference,NLR ATB,https://atb.nlr.gov/electricity/2025/commercial_battery_storage,2026-10-21,Parameters checked and scenario implemented
+Local project evidence,Authorized tribal institutions,No public endpoint established,2026-10-21,Missing; no private data sought or inferred
+EDA CEDS guidance,EDA,https://www.eda.gov/resources/comprehensive-economic-development-strategy/content,2026-10-21,Four-element planning framework; participation not completed
+West Central Vermont dashboard,West Central Vermont,https://www.westcentralvt.org/ceds-dashboard-1/,2026-10-21,Communication benchmark; no transferred priorities
+CEDS in Action,CEDS Central,https://www.cedscentral.com/ceds-in-action.html,2026-10-21,Case collection; not a statistical comparator
+ACS MOE handbook,Census,https://www.census.gov/content/dam/Census/library/publications/2018/acs/acs_general_handbook_2018_ch08.pdf,2026-10-21,Approximate derived MOE methods
+Cherokee Strategic Energy Plan,Cherokee Nation,https://cherokee.org/media/h31hnqhr/2025-04-21-cherokee-nation-strategic-energy-plan-final.pdf,2026-10-21,2025 public plan retrieved; pages 3–4 reviewed; project approval not implied
+White Earth housing,White Earth Nation,https://www.whiteearth.com/divisions/housing,2026-10-21,Public program scope; older dated content not treated as current capacity
+White Earth economic development,White Earth Nation,https://www.whiteearth.com/divisions/economic-development,2026-10-21,Public mission context; proposed actions not approved
+White Earth historical CEDS,White Earth Nation,https://www.whiteearth.com/media/pages/divisions/economic-development/ceds/58ca9da733-1726160053/ceds-update-2013.pdf,2026-10-21,August 2013 historical document; not evidence of current adopted priorities
+Official DSIP Fall 2026 project description,Indiana University,"references/DSIP_Fall_2026_Project_Descriptions.pdf, page 6",2026-10-21,Initial scope verified; later scope/acceptance not established
