@@ -4,7 +4,7 @@ import csv,json
 ROOT=Path(__file__).resolve().parents[1]
 def save(name,rows):
     with (ROOT/'canonical'/name).open('w',newline='',encoding='utf-8') as f:
-        w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+        w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n' if name=='swot_register.csv' else '\r\n');w.writeheader();w.writerows(rows)
 d=json.loads((ROOT/'references/decision_framework.json').read_text())
 (ROOT/'canonical/decisions.json').write_text(json.dumps(d,indent=2))
 save('action_register.csv',d['actions']);save('swot_register.csv',d['swot'])
